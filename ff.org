@@ -107,86 +107,135 @@
 :PROPERTIES:
 :URL: http://versky.com/feed
 :ENABLED: yes
+:INTERVAL: 14400
 :END:
 刚开始独立博客时的一位博友，更新至今。
 ** [[https://taxodium.ink][Taxodium]]
 :PROPERTIES:
 :URL: https://taxodium.ink/rss.xml
 :ENABLED: yes
+:INTERVAL: 14400
 :END:
 技术、日常，emacs,等等，内容颇有质量。
 ** [[https://zhoutian.com][周天记]]
 :PROPERTIES:
 :URL: https://zhoutian.com/rss.xml
 :ENABLED: yes
+:INTERVAL: 14400
 :END:
 满心，90后，生活类博客。
 ** [[https://me.xu19.com][我是军爸]] :80后:
 :PROPERTIES:
 :URL: https://me.xu19.com/feed/
 :ENABLED: yes
+:INTERVAL: 14400
 :END:
 军爸，从事单片机编程教育行业。
 ** [[https://vind.ink][风·墨]]
 :PROPERTIES:
 :URL: https://Vind.ink/feed/
 :ENABLED: yes
+:INTERVAL: 14400
 :END:
 摄影、音乐、博客、生活。
 ** [[https://www.pgoj.top][平哥偶记]]
 :PROPERTIES:
 :URL: https://www.pgoj.top/feed
 :ENABLED: yes
+:INTERVAL: 14400
 :END:
 博客历程长，文字耐读。
 ** [[https://www.mrhe.net][飞絮落叶雪]]
 :PROPERTIES:
 :URL: https://www.mrhe.net/index.xml
 :ENABLED: yes
+:INTERVAL: 14400
 :END:
 中年大叔老何。
 ** [[https://www.zhyok.cn][秋記]] :80后:
 :PROPERTIES:
 :URL: https://www.zhyok.cn/feed/
 :ENABLED: yes
+:INTERVAL: 14400
 :END:
 一个叛逆的八零后日常博客。
 ** [[https://synyan.cn][旅行漫记]]
 :PROPERTIES:
 :URL: https://synyan.cn/feed/
 :ENABLED: yes
+:INTERVAL: 14400
 :END:
 摄影、旅行、博物馆，20多年老博客，阅之可增见闻。
 ** [[https://www.iyuren.com][山野愚人居]] :80后:
 :PROPERTIES:
 :URL: https://www.iyuren.com/rss
 :ENABLED: yes
+:INTERVAL: 14400
 :END:
 80后，文字朴实，值得一读。
 ** [[https://zhujay.com][朱小呆]]
 :PROPERTIES:
 :URL: https://zhujay.com/feed
 :ENABLED: yes
+:INTERVAL: 14400
 :END:
 朱小呆，记录生活、分享美好。
 ** [[https://zhou.ge][忆往事]] :80后:
 :PROPERTIES:
 :URL: https://zhou.ge/feed/
 :ENABLED: yes
+:INTERVAL: 14400
 :END:
 周哥，80后，客家人。
 ** [[https://www.3v.hk][允赫先森'sBlog]] :80后:
 :PROPERTIES:
 :URL: https://www.3v.hk/feed/
 :ENABLED: yes
+:INTERVAL: 14400
 :END:
 允赫先森，80后自由职业者。
 ** [[https://xyzbz.cn][子夜松声]]
 :PROPERTIES:
 :URL: https://xyzbz.cn/feed/
 :ENABLED: yes
+:INTERVAL: 14400
 :END:
 网友小宋，生活博客。
+** [[https://www.leitao.cn][水拍石]] :80后:
+:PROPERTIES:
+:URL: https://www.leitao.cn/feed/
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+生活感悟，内容丰富。
+** [[https://www.skyue.com][拾月的博客]]
+:PROPERTIES:
+:URL: https://www.skyue.com/feed/
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+90后，互联网行业从业。
+** [[https://wangyurui.com][太隐]]
+:PROPERTIES:
+:URL: https://wangyurui.com/feed.xml
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+生活、随笔、哲思。
+** [[https://www.jfsay.com][静风说]]
+:PROPERTIES:
+:URL: https://www.jfsay.com/feed/
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+中年夫妻的日常生活。
+** [[https://www.seis-jun.xyz][SEISAMUSE]]
+:PROPERTIES:
+:URL: https://www.seis-jun.xyz/atom.xml
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+作者阿细，笔记、随笔、工作记账。
 
 * 博客聚集
 阅读各博客聚集的精选文章。
