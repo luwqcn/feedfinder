@@ -111,7 +111,7 @@
           <div class="source">
             <div class="src-head">
               <span class="src-dot"></span>
-              <a class="src-link src-name" href="${esc(f.link || f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.title)}</a>
+              <a class="src-link src-name" href="${esc(f.link || f.url)}" target="_blank" rel="noopener">${esc(f.title)}</a>
               <span class="src-count">${f.posts.length} 篇</span>
             </div>
             ${f.description ? `<p class="src-desc">${f.description}</p>` : ''}
@@ -126,10 +126,10 @@
                 </div>
                 <div class="card-body">
                   <div class="card-text">
-                    <h3 class="card-title"><a href="${esc(a.link || '#')}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h3>
+                    <h3 class="card-title"><a href="${esc(a.link || '#')}" target="_blank" rel="noopener">${esc(a.title)}</a></h3>
                     <p class="card-summary">${esc(plain(a.summary)) || '（该源未提供摘要）'}</p>
                   </div>
-                  ${img ? `<a class="card-thumb" href="${esc(a.link || '#')}" target="_blank" rel="noopener noreferrer"><img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer"></a>` : ''}
+                  ${img ? `<a class="card-thumb" href="${esc(a.link || '#')}" target="_blank" rel="noopener"><img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer"></a>` : ''}
                 </div>
               </article>`;
               }).join('')}

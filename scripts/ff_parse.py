@@ -101,7 +101,7 @@ def markup_to_html(text: str) -> str:
         target = m.group(1).strip()
         label = (m.group(2) or "").strip() or target
         if target.lower().startswith(ALLOWED_URL_SCHEMES):
-            rel = "" if target.lower().startswith("mailto:") else ' target="_blank" rel="noopener noreferrer"'
+            rel = "" if target.lower().startswith("mailto:") else ' target="_blank" rel="noopener"'
             out.append(f'<a href="{html.escape(target, quote=True)}"{rel}>{html.escape(label)}</a>')
         else:
             out.append(html.escape(label))
