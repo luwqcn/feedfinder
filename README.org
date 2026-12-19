@@ -1,16 +1,16 @@
 #+TITLE: FeedFinder
 
-博客订阅展示站：从 Org 源清单读订阅源，定时抓取，生成单页展示站 + 部署到 Cloudflare Pages。
+博客订阅展示站：从 Org 源清单读订阅源，定时抓取，生成单页展示站 + 部署到 GitHub Pages（gh-pages 分支）。
 
 * 目录与职责
 
-- *源清单（唯一编辑处）*：weborg 仓库的 =org/ff.org=（与本仓库同级）
+- *源清单（唯一编辑处）*：主站仓库的 =org/ff.org=（与 feedfinder 同级）
   - *订阅源*：任意级别的标题，只要带 Org 链接 =[[博客主页][源名]]= 且属性抽屉有 =:URL:=，就是源（级别不参与判定）。属性抽屉写 =URL=（feed 地址）、=ENABLED=、=INTERVAL=（秒）；兼容 =- [[博客主页][源名]]= 列表项与旧 =:LINK:= 属性写法。标题行尾可带 Org 标签（如 =:80后:=），解析时自动剥掉。
   - *分类（层级自适应）*：多个一级标题 → 只看一级标题；只有一个一级标题 → 一级标题是分类，某个二级标题下若有 ≥2 个三级订阅源，该二级标题也算分类（否则不算）。没有一级标题时降级：顶层节点下含 ≥2 个直接子源的算分类。
   - 分类/源标题下的正文段落 = 各自的简介，照抄原文展示，代码不写死文案。
   - 每个源归到最近的分类祖先；分类本身不作为源。
 - *本项目*：独立的 git 仓库（本项目根目录），推送到自己的 GitHub 远端。
-  根目录的 =ff.org= 是源清单的*镜像副本*，由同步脚本生成，CI 读它（CI 里没有 weborg）。
+  根目录的 =ff.org= 是源清单的*镜像副本*，由同步脚本生成，CI 读它（CI 里只有这份镜像）。
 
 #+BEGIN_SRC text
 feedfinder/
@@ -19,22 +19,22 @@ feedfinder/
     ff_parse.py         纯 Python：ff.org -> data/feeds.json（CI 无 Emacs 依赖）
     ff-parse.el          旧版 Emacs 解析器，保留作对照，不再被调用
     ff_fetch.py          增量抓取 -> data/state.db（SQLite，ETag 条件请求）
-    ff_generate.py       生成 dist/：JSON + 静态站（内容指纹判变化）
+    ff_generate.py       生成 dist/：JSON + 静态站（内容指纹判变化；写 .nojekyll / CNAME）
     ff_run.sh            解析/抓取/生成一条龙
-    ff-sync.sh           把 weborg 的 ff.org 同步过来、提交、推 GitHub
+    ff-sync.sh           把主站仓库的 ff.org 同步过来、提交、推 GitHub
   templates/index.html   页面骨架
   static/                样式与脚本
   data/                  运行时数据（gitignore）
-  dist/                  静态产物（gitignore，部署这个目录）
+  dist/                  静态产物（gitignore，推送到 gh-pages 分支）
   .github/workflows/ff.yml  GitHub Actions（生效文件）
   ci/ff.yml.template     workflow 副本，改了记得同步过去
 #+END_SRC
 
 * 本地改了 ff.org 之后
 
-*方式一（自动）*：在 weborg 仓库照常 =git commit=（含 =org/ff.org=），post-commit hook 会自动调用 =ff-sync.sh=：复制源清单 → 提交 → 推 GitHub → 触发 Actions。日志在 =data/sync.log=。
+*方式一（自动）*：在主站仓库照常 =git commit=（含 =org/ff.org=），post-commit hook 会自动调用 =ff-sync.sh=：复制源清单 → 提交 → 推 GitHub → 触发 Actions（抓取并部署 gh-pages）。日志在 =data/sync.log=。
 
-*方式二（手动）*：不想提交 weborg 时，直接跑：
+*方式二（手动）*：不想在主站仓库提交时，直接跑：
 
 #+BEGIN_SRC sh
 cd /path/to/feedfinder
@@ -43,7 +43,7 @@ cd /path/to/feedfinder
 
 脚本用 SHA256 内容指纹判断，源清单没变就跳过；要强制推送加 =--force=；只看不推加 =--dry-run=。
 
-推送需要 GitHub PAT（Contents: Read and write），通过 =GH_TOKEN= 环境变量传入；没设就用 git 已配置的凭证。
+推送需要 GitHub PAT（Contents: Read and write），通过 =GH_TOKEN= 环境变量传入；没设就用 git 已配置的凭证。（这只是 =ff-sync.sh= 把 main 推上 GitHub 用的，跟部署无关。）
 
 * 本地预览
 
@@ -52,35 +52,37 @@ cd /path/to/feedfinder
 ./scripts/ff_run.sh --serve        # http://127.0.0.1:1314/
 #+END_SRC
 
-脚本默认读 =../weborg/org/ff.org=；找不到时回退到本仓库的 =ff.org= 副本（跟 CI 一致）。
+脚本默认读同级主站仓库的 =org/ff.org=；找不到时回退到本仓库的 =ff.org= 副本（跟 CI 一致）。
 
-* GitHub Actions（路线 A · wrangler 直传）
+* GitHub Actions（gh-pages 分支部署）
 
 workflow 已激活在 =.github/workflows/ff.yml=（=ci/ff.yml.template= 是同样内容的副本）。触发方式：
 
 - *源清单改动*：=ff-sync.sh= 推送后立刻跑一次（改完即生效）
 - *定时兜底*：每 4 小时（北京 08/12/16/20/00/04）抓新文章
-- *手动*：workflow_dispatch
+- *手动*：workflow_dispatch；勾选 =force_deploy= 可跳过内容指纹强制部署（首次迁移/补部署用）
 
 关键设计：
 
 - =actions/cache= 用 =key: ff-state-${{ github.run_id }}= + =restore-keys: ff-state-=：每次 run 恢复上一次的状态、再存一份新的。GitHub 缓存同 key 不可变，*不能固定 key*，否则 =state.db= 永远停在首次缓存，ETag 失效、每次全量抓。state.db 只有几十 KB，条目累积可忽略。
-- 生成器用*内容指纹*（只含文章/源/样式/模板，剔除时间戳）判断变化——否则 CI 每次全新环境下时间戳必变，会导致「永远有变化、每次都部署」。
-- 只有 =changed=1= 时才 =wrangler pages deploy=；直传不消耗 Cloudflare Pages 的每月 500 次构建配额。
+- 生成器用*内容指纹*（文章/源/分类/样式/模板 + CNAME，剔除时间戳）判断变化——否则 CI 每次全新环境下时间戳必变，会导致「永远有变化、每次都部署」。
+- 只有 =changed=1=（或手动 =force_deploy=）时才把 =dist/= 推送到 =gh-pages= 分支：在产物目录里 =git init=、单提交、=--force= 覆写（不留部署历史）。GitHub Pages 以该分支根目录为站点源。
+- 推送用 workflow 内置的 =GITHUB_TOKEN=（=permissions: contents: write=），不需要任何额外 Secrets，也不用装 wrangler。
+- 生成器同时写 =dist/.nojekyll=（跳过 Jekyll 处理）和 =dist/CNAME=：默认取 =FF_SITE_URL= 的主机名（=ff.luwq.cn=）；站点地址是 =*.github.io= 时自动不写；也可用 =FF_CNAME= 显式覆盖。
 - 解析 =ff.org= 用纯 Python（=ff_parse.py=），CI 不需要安装 Emacs。
 
 需要的 Secrets：
 
-- =CLOUDFLARE_API_TOKEN=：Pages:Edit 权限
-- =CLOUDFLARE_ACCOUNT_ID=：在 Cloudflare 后台复制你自己的 Account ID
+- 无。仓库 Settings → Secrets 里的 =CLOUDFLARE_API_TOKEN=、=CLOUDFLARE_ACCOUNT_ID= 可以删掉。若推送 gh-pages 报 403，去 Settings → Actions → General 确认 Workflow permissions 允许读写。
 
 * 上线步骤
 
-1. 建 GitHub 仓库（建议公开，便于匿名查 Actions），把本项目推上去。
-2. 建 Cloudflare Pages 项目 =feedfinder=（Direct Upload）——项目名以 Cloudflare 后台为准，别按域名猜。
-3. 在 Cloudflare 给你的域名加 CNAME：=ff= → =feedfinder.pages.dev=。
-4. 在 GitHub 仓库配上面两个 Secrets，放好 workflow。
-5. 跑一次 =ff-sync.sh --force= 触发首次部署。
+1. 建 GitHub 仓库（public；GitHub Pages 在公开库上免费可用，也方便匿名查 Actions），把本项目推上去。
+2. 跑一次 Actions 的 workflow_dispatch 并勾选 =force_deploy=（或推一次代码 / 等定时），先生成 =gh-pages= 分支。
+3. 仓库 Settings → Pages → Build and deployment → Source 选 *Deploy from a branch*，Branch 选 =gh-pages=、目录 =/ (root)=，保存。
+4. Cloudflare DNS：把 =ff= 记录改为 CNAME → =luwqcn.github.io=，*代理状态必须选「仅 DNS」（灰云）*，橙云会挡住 Let's Encrypt 证书签发。
+5. 在 GitHub Pages 设置里填 Custom domain =ff.luwq.cn=，等 DNS 检查通过、证书签发后勾选 Enforce HTTPS。
+6. 验证 =https://ff.luwq.cn=；旧 Cloudflare Pages 项目和旧 CNAME 值先留作回滚，确认无误后再删。
 
 * 规则备忘
 

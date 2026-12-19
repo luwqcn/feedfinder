@@ -13,6 +13,7 @@ import shutil
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 from pathlib import Path
+from urllib.parse import urlparse
 from xml.etree import ElementTree as ET
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
@@ -155,16 +156,18 @@ def write_text(path: Path, text: str) -> None:
     path.write_text(text, encoding="utf-8")
 
 
-def content_fingerprint(boot: dict, root: Path) -> str:
-    """内容指纹：只含文章/源/分类/样式/模板，剔除 built_at/fetched_at 时间戳。
+def content_fingerprint(boot: dict, root: Path, cname: str = "") -> str:
+    """内容指纹：只含文章/源/分类/样式/模板/部署元信息，剔除 built_at/fetched_at 时间戳。
 
     CI 每轮都是全新环境、时间戳必变，若用整目录哈希会导致「永远有变化」。
+    CNAME 也进指纹：自定义域名变了要触发一次重新部署。
     """
     h = hashlib.sha256()
     payload = {
         "articles": boot["articles"],
         "feeds": boot["feeds"],
         "categories": boot["categories"],
+        "deploy": {"nojekyll": True, "cname": cname},
     }
     h.update(json.dumps(payload, ensure_ascii=False, sort_keys=True).encode())
     for name in ("templates/index.html", "static/app.css", "static/app.js", "static/favicon.svg"):
@@ -187,6 +190,12 @@ def main() -> int:
                 child.unlink()
     dist.mkdir(parents=True, exist_ok=True)
     site_url = os.environ.get("FF_SITE_URL", "https://ff.luwq.cn").rstrip("/")
+    # GitHub Pages 分支部署的自定义域名：默认取站点地址的主机名；*.github.io 不写 CNAME
+    cname = os.environ.get("FF_CNAME")
+    if cname is None:
+        host = urlparse(site_url).hostname or ""
+        cname = "" if host.endswith("github.io") else host
+    cname = cname.strip()
     built = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
 
     articles, feeds = load_articles(root / "data" / "state.db")
@@ -240,7 +249,13 @@ def main() -> int:
         shutil.copy2(root / "static" / name, assets / name)
     shutil.copy2(root / "static" / "favicon.svg", dist / "favicon.svg")
 
-    digest = content_fingerprint(boot, root)
+    # GitHub Pages 分支部署：.nojekyll 跳过 Jekyll 处理；
+    # CNAME 每次随产物重写，否则强推后自定义域名会被重置成 *.github.io
+    write_text(dist / ".nojekyll", "")
+    if cname:
+        write_text(dist / "CNAME", cname + "\n")
+
+    digest = content_fingerprint(boot, root, cname)
     hash_file = root / "data" / "last-build-hash"
     changed = not hash_file.exists() or hash_file.read_text().strip() != digest
     hash_file.write_text(digest + "\n", encoding="utf-8")
