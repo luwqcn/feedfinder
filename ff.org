@@ -236,6 +236,21 @@
 :INTERVAL: 14400
 :END:
 作者阿细，笔记、随笔、工作记账。
+** [[https://www.xiangshitan.com][响石潭]] :80后:
+:PROPERTIES:
+:URL: https://www.xiangshitan.com/feed.php
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+建于2008年，记录生活。
+
+** [[https://tumutanzi.com][土木坛子]]
+:PROPERTIES:
+:URL: https://tumutanzi.com/index.xml
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+一个长期主义个人博客。
 
 * 博客聚集
 阅读各博客聚集的精选文章。
