@@ -18,6 +18,9 @@
       没有一级标题   -> 降级：顶层节点下含 >=2 个直接子源的算分类
 
     分类简介 -> 分类标题下、第一个子标题之前的正文（照抄 ff.org，不自行编文案）
+
+    排除 -> 标题行尾带 :noexport: 标签的标题及其整棵子树都不输出（不作为分类/源），
+            但仍作为占位节点参与分类层级判定：排除一节不会让其余分类结构发生漂移。
 """
 
 from __future__ import annotations
@@ -137,7 +140,13 @@ def make_node(level: int, raw_title: str, kind: str = "head") -> dict:
         "parent": None,
         "maybe_feed": False,
         "is_category": False,
+        "excluded": False,
     }
+
+
+def has_noexport(tags: list[str]) -> bool:
+    """标题标签里有没有 :noexport:（大小写不敏感）。"""
+    return any(t.lower() == "noexport" for t in tags)
 
 
 def walk(nodes: list[dict]):
@@ -165,6 +174,8 @@ def parse(text: str, source: str) -> dict:
                 stack[-1]["children"].append(node)
             else:
                 roots.append(node)
+            # 自己带 :noexport: 或祖先带 :noexport:（整棵子树排除）
+            node["excluded"] = has_noexport(node["tags"]) or bool(stack and stack[-1]["excluded"])
             stack.append(node)
             current = node
             in_props = False
@@ -176,8 +187,10 @@ def parse(text: str, source: str) -> dict:
             node = make_node(level, item.group(1), kind="list")
             if stack:
                 node["parent"] = stack[-1]
+                node["excluded"] = has_noexport(node["tags"]) or stack[-1]["excluded"]
                 stack[-1]["children"].append(node)
             else:
+                node["excluded"] = has_noexport(node["tags"])
                 roots.append(node)
             current = node       # 属性写列表项；列表项不进 stack（下面不会再挂标题）
             in_props = False
@@ -204,11 +217,17 @@ def parse(text: str, source: str) -> dict:
     nodes = list(walk(roots))
 
     # 订阅源按特征判定，与标题级别无关：有 Org 链接 + 有 :URL:
+    # 被排除的节点不算源，这样分类计数（>=2 个子源）也不会把它们算进去
     for node in nodes:
+        if node["excluded"]:
+            node["maybe_feed"] = False
+            continue
         url = (node["props"].get("URL") or "").strip()
         node["maybe_feed"] = bool(node["link"] and url)
 
-    # 分类判定：级别只在这里起作用
+    # 分类判定：级别只在这里起作用。
+    # 注意 level1 仍包含被排除的占位标题，保持「有几个一级标题」这个结构判断不变；
+    # 但被排除节点不作为源（maybe_feed=False），所以也不会计入分类判定。
     level1 = [n for n in roots if n["kind"] == "head" and n["level"] == 1]
     if len(level1) > 1:
         category_nodes = level1
@@ -216,7 +235,7 @@ def parse(text: str, source: str) -> dict:
         top = level1[0]
         category_nodes = [top]
         for child in top["children"]:
-            if child["kind"] == "head" and child["level"] == 2:
+            if child["kind"] == "head" and child["level"] == 2 and not child["excluded"]:
                 if sum(1 for c in child["children"] if c["maybe_feed"]) >= 2:
                     category_nodes.append(child)
     else:
@@ -226,6 +245,8 @@ def parse(text: str, source: str) -> dict:
             category_nodes = [n for n in roots
                               if any(c["maybe_feed"] for c in n["children"])]
 
+    # 分类输出：去掉被排除的占位标题
+    category_nodes = [n for n in category_nodes if not n["excluded"]]
     for node in category_nodes:
         node["is_category"] = True
 
@@ -237,10 +258,10 @@ def parse(text: str, source: str) -> dict:
             parent = parent["parent"]
         return None
 
-    # 输出：源归到最近的分类祖先；分类本身不作为源
+    # 输出：源归到最近的分类祖先；分类本身不作为源，被排除的整棵子树也不输出
     feeds = []
     for node in nodes:
-        if not node["maybe_feed"] or node["is_category"]:
+        if node["excluded"] or not node["maybe_feed"] or node["is_category"]:
             continue
         url = node["props"]["URL"].strip()
         link = node["link"] or (node["props"].get("LINK") or "").strip() or url

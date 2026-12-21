@@ -252,7 +252,15 @@
 :END:
 一个长期主义个人博客。
 
-* 博客聚集
+** [[https://n2g.cn][Xio's]] :80后:
+:PROPERTIES:
+:URL: https://n2g.cn/rss.xml
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+80后，狮子座，蜀国人。
+
+* 博客聚集 :noexport:
 阅读各博客聚集的精选文章。
 ** [[https://www.foreverblog.cn][十年之约]]
 :PROPERTIES:

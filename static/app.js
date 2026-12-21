@@ -1,12 +1,11 @@
-/* ff · 博客目录：独立博客为主（每源最多 5 篇），博客聚集每源 2 篇，仅显示近两天 */
+/* ff · 博客目录：每源只显示最新 1 篇，仅显示近两天 */
 (() => {
   'use strict';
   const boot = window.FF_BOOT;
   if (!boot) return;
   const $ = (id) => document.getElementById(id);
   const FRESH_MS = 48 * 60 * 60 * 1000;
-  const LIMITS = { '独立博客': 5, '博客聚集': 2 };
-  const DEFAULT_LIMIT = 2;
+  const PER_FEED_LIMIT = 1;
 
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => (
     { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -56,8 +55,7 @@
     // 标签从全部启用源聚合，不受"近两天有更新"影响
     const allFeeds = (boot.feeds || []).map((f) => {
       const posts = byFeed.get(f.slug) || [];
-      const limit = LIMITS[f.category] ?? DEFAULT_LIMIT;
-      return { ...f, posts: posts.slice(0, limit), latest: posts[0]?.published || '' };
+      return { ...f, posts: posts.slice(0, PER_FEED_LIMIT), latest: posts[0]?.published || '' };
     });
     const active = allFeeds.filter((f) => f.posts.length);
     active.sort((a, b) => b.latest.localeCompare(a.latest));
@@ -183,5 +181,5 @@
 
   const activeFeeds = render();
   $('footStat').textContent =
-    `${activeFeeds} 个源近两天有更新 · 独立博客每源最多 5 篇、博客聚集 2 篇 · 更新于 ${relTime(boot.meta.fetched_at || boot.meta.built_at)}`;
+    `${activeFeeds} 个源近两天有更新 · 每个源只显示最新 1 篇 · 更新于 ${relTime(boot.meta.fetched_at || boot.meta.built_at)}`;
 })();
