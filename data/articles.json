@@ -1,0 +1,704 @@
+{
+  "meta": {
+    "title": "FeedFinder",
+    "description": "FeedFinder, 订阅自己喜欢阅读的博客。",
+    "site_url": "https://ff.luwq.cn",
+    "built_at": "2026-12-26T14:39:05+00:00",
+    "fetched_at": "2026-12-26T14:38:21+00:00",
+    "total": 20
+  },
+  "categories": [
+    {
+      "name": "独立博客",
+      "slug": "indie",
+      "count": 20,
+      "description": "收集以生活、随笔、阅读等主题文章为主的博客，观人生百态。订阅地址皆从网站公开渠道获取，如有不便请通过<a href=\"mailto:lu@weiqiang.org\">邮件</a>联系删除。随机添加，无排名。"
+    }
+  ],
+  "feeds": [
+    {
+      "slug": "freemindplus-608138",
+      "title": "Free Mind",
+      "category": "独立博客",
+      "description": "张驰原，大佬，技术为多。",
+      "tags": [],
+      "url": "https://freemind.pluskid.org/rss.xml",
+      "link": "https://freemind.pluskid.org",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "lmsim-f59aa8",
+      "title": "LMS",
+      "category": "独立博客",
+      "description": "80后博主，很早就关注了。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://lms.im/feed",
+      "link": "https://lms.im",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwseisjunxy-f2f4d8",
+      "title": "SEISAMUSE",
+      "category": "独立博客",
+      "description": "作者阿细，笔记、随笔、工作记账。",
+      "tags": [],
+      "url": "https://www.seis-jun.xyz/atom.xml",
+      "link": "https://www.seis-jun.xyz",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "taxodiumink-784421",
+      "title": "Taxodium",
+      "category": "独立博客",
+      "description": "技术、日常，emacs,等等，内容颇有质量。",
+      "tags": [],
+      "url": "https://taxodium.ink/rss.xml",
+      "link": "https://taxodium.ink",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "n2gcn-9d9575",
+      "title": "Xio's",
+      "category": "独立博客",
+      "description": "80后，狮子座，蜀国人。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://n2g.cn/rss.xml",
+      "link": "https://n2g.cn",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "www3vhk-b45ca9",
+      "title": "允赫先森'sBlog",
+      "category": "独立博客",
+      "description": "允赫先森，80后自由职业者。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://www.3v.hk/feed/",
+      "link": "https://www.3v.hk",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "liuzcn-016b0b",
+      "title": "刘郎阁",
+      "category": "独立博客",
+      "description": "生活与技术类文章。",
+      "tags": [],
+      "url": "https://liuz.cn/feed/",
+      "link": "https://liuz.cn",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "shitao5org-4cb7e4",
+      "title": "吴诗涛",
+      "category": "独立博客",
+      "description": "嘉兴人，极自律。",
+      "tags": [],
+      "url": "https://shitao5.org/index.xml",
+      "link": "https://shitao5.org",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "zhoutiancom-3bca8f",
+      "title": "周天记",
+      "category": "独立博客",
+      "description": "满心，90后，生活类博客。",
+      "tags": [],
+      "url": "https://zhoutian.com/rss.xml",
+      "link": "https://zhoutian.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwxiangshit-b775d4",
+      "title": "响石潭",
+      "category": "独立博客",
+      "description": "建于2008年，记录生活。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://www.xiangshitan.com/feed.php",
+      "link": "https://www.xiangshitan.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "tumutanzicom-650d11",
+      "title": "土木坛子",
+      "category": "独立博客",
+      "description": "一个长期主义个人博客。",
+      "tags": [],
+      "url": "https://tumutanzi.com/index.xml",
+      "link": "https://tumutanzi.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wangyuruicom-23f93a",
+      "title": "太隐",
+      "category": "独立博客",
+      "description": "生活、随笔、哲思。",
+      "tags": [],
+      "url": "https://wangyurui.com/feed.xml",
+      "link": "https://wangyurui.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "xyzbzcn-15d4e1",
+      "title": "子夜松声",
+      "category": "独立博客",
+      "description": "网友小宋，生活博客。",
+      "tags": [],
+      "url": "https://xyzbz.cn/feed/",
+      "link": "https://xyzbz.cn",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwiyurencom-34a0d7",
+      "title": "山野愚人居",
+      "category": "独立博客",
+      "description": "80后，文字朴实，值得一读。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://www.iyuren.com/rss",
+      "link": "https://www.iyuren.com",
+      "status": "error",
+      "enabled": 1
+    },
+    {
+      "slug": "cuixipingcom-86a869",
+      "title": "崔话记",
+      "category": "独立博客",
+      "description": "老博客，内容丰富，温度深度兼具。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://cuixiping.com/blog/feed/",
+      "link": "https://cuixiping.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwpgojtop-7a25b5",
+      "title": "平哥偶记",
+      "category": "独立博客",
+      "description": "博客历程长，文字耐读。",
+      "tags": [],
+      "url": "https://www.pgoj.top/feed",
+      "link": "https://www.pgoj.top",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "zhouge-9131b4",
+      "title": "忆往事",
+      "category": "独立博客",
+      "description": "周哥，80后，客家人。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://zhou.ge/feed/",
+      "link": "https://zhou.ge",
+      "status": "error",
+      "enabled": 1
+    },
+    {
+      "slug": "mexu19com-fa9450",
+      "title": "我是军爸",
+      "category": "独立博客",
+      "description": "军爸，从事单片机编程教育行业。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://me.xu19.com/feed/",
+      "link": "https://me.xu19.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwskyuecom-cb7fe4",
+      "title": "拾月的博客",
+      "category": "独立博客",
+      "description": "90后，互联网行业从业。",
+      "tags": [],
+      "url": "https://www.skyue.com/feed/",
+      "link": "https://www.skyue.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "synyancn-41bc88",
+      "title": "旅行漫记",
+      "category": "独立博客",
+      "description": "摄影、旅行、博物馆，20多年老博客，阅之可增见闻。",
+      "tags": [],
+      "url": "https://synyan.cn/feed/",
+      "link": "https://synyan.cn",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "xinsenzcom-26606d",
+      "title": "星辰茶话",
+      "category": "独立博客",
+      "description": "一位80后的博客，生活方式。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://xinsenz.com/feed",
+      "link": "https://xinsenz.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "zhujaycom-8d5d07",
+      "title": "朱小呆",
+      "category": "独立博客",
+      "description": "朱小呆，记录生活、分享美好。",
+      "tags": [],
+      "url": "https://zhujay.com/feed",
+      "link": "https://zhujay.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "lhcyorg-b8b0ba",
+      "title": "林海草原",
+      "category": "独立博客",
+      "description": "文字真诚。",
+      "tags": [],
+      "url": "https://lhcy.org/feed/",
+      "link": "https://lhcy.org",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "liangmouyinc-0bdc20",
+      "title": "梁三川",
+      "category": "独立博客",
+      "description": "原名梁某银，日更，文笔不错。",
+      "tags": [],
+      "url": "https://liangmouyin.com/index.xml",
+      "link": "https://liangmouyin.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwleitaocn-956974",
+      "title": "水拍石",
+      "category": "独立博客",
+      "description": "生活感悟，内容丰富。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://www.leitao.cn/feed/",
+      "link": "https://www.leitao.cn",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "taozzac-3c47cb",
+      "title": "涛叔",
+      "category": "独立博客",
+      "description": "技术为主，但偶尔一篇生活文，能给人不少启发。",
+      "tags": [],
+      "url": "https://tao.zz.ac/feed.xml",
+      "link": "https://tao.zz.ac",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwzhyokcn-cc71ae",
+      "title": "秋記",
+      "category": "独立博客",
+      "description": "一个叛逆的八零后日常博客。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://www.zhyok.cn/feed/",
+      "link": "https://www.zhyok.cn",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "yihuiorg-78569d",
+      "title": "谢益辉",
+      "category": "独立博客",
+      "description": "大佬，善诗文。",
+      "tags": [],
+      "url": "https://yihui.org/cn/index.xml",
+      "link": "https://yihui.org",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwxianminor-143283",
+      "title": "贤民",
+      "category": "独立博客",
+      "description": "自学计算机技术的榜样。",
+      "tags": [],
+      "url": "https://www.xianmin.org/index.xml",
+      "link": "https://xianmin.org",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "hongtaohcom-f7d331",
+      "title": "郝鸿涛",
+      "category": "独立博客",
+      "description": "计算机博士，有随笔有技术教程，能学到不少。",
+      "tags": [],
+      "url": "https://hongtaoh.com/cn/index.xml",
+      "link": "https://hongtaoh.com/cn/",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "yayunet-344581",
+      "title": "雅余",
+      "category": "独立博客",
+      "description": "生活方式，极简，影像。",
+      "tags": [],
+      "url": "https://yayu.net/feed",
+      "link": "https://yayu.net",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "verskycom-552fad",
+      "title": "静水流渊",
+      "category": "独立博客",
+      "description": "刚开始独立博客时的一位博友，更新至今。",
+      "tags": [
+        "80后"
+      ],
+      "url": "http://versky.com/feed",
+      "link": "http://versky.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwjfsaycom-a8a69a",
+      "title": "静风说",
+      "category": "独立博客",
+      "description": "中年夫妻的日常生活。",
+      "tags": [],
+      "url": "https://www.jfsay.com/feed/",
+      "link": "https://www.jfsay.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "vindink-a64730",
+      "title": "风·墨",
+      "category": "独立博客",
+      "description": "摄影、音乐、博客、生活。",
+      "tags": [],
+      "url": "https://Vind.ink/feed/",
+      "link": "https://vind.ink",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwmrhenet-76b94d",
+      "title": "飞絮落叶雪",
+      "category": "独立博客",
+      "description": "中年大叔老何。",
+      "tags": [],
+      "url": "https://www.mrhe.net/index.xml",
+      "link": "https://www.mrhe.net",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwweiwencha-a96928",
+      "title": "魏文超",
+      "category": "独立博客",
+      "description": "生活记录，常有灵光一闪。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://www.weiwenchao.com/rss.xml",
+      "link": "https://weiwenchao.com",
+      "status": "ok",
+      "enabled": 1
+    }
+  ],
+  "articles": [
+    {
+      "guid": "https://www.xiangshitan.com/post/3539.html",
+      "title": "我的2026，动",
+      "link": "https://www.xiangshitan.com/post/3539.html",
+      "author": "",
+      "published": "2026-12-26T13:02:02+00:00",
+      "summary": "<p>岁末，下次再码文字便是2027年。回望今年，不断的在发展中解决发展的问题。这一年，遇到太多的难题，但都得以逢山开路，遇水架桥，难题犹如坚冰，一件件的消融。这一年，渐渐的从“定”的执着，走向了“动”的常态。以前总觉得“动”是一个很可怕的事情，意味着不稳定，不踏实，不可控，没有安全感。今年彻底颠覆了这个认知，动才是常态，动才是稳定，动才能解决问题，动才能应万变，动才能有无限的可能。尤其在工作中，无数次担心，都因为“动”而化解，反而“定”是自己给自己戴上的枷锁，必须要自己从内向外打破这堵思维里的墙，扎扎实实的勇敢面对“动”的无常。<br /></p><p></p><p>我看了下过去17年每一年给自己的关键词“频道、推倒重来、回归简单、从心选择、心跳、流水账、返观内照、充电、精气神、芳华、无知、走出舒适区、活着、艰难、自然、应变、定”。每年的词是越来越短，短到2027年我想慢下来，慢慢的让种子生根发芽，开花结果，慢慢的让花成花，让树成树。需要与自己和解，好好疼爱自己，别让过去的种种，绑住现在的自己。更别总盯着自己的不完美，还是要接纳遗憾，包容短板。2027，需要善待自己，我想这也是给自己最珍贵的肯定。心气足了，走路也会带风。话说，今天出太阳了，望着天空，白云朵朵，奔跑在体育场，我和大自然肩并肩。</p>",
+      "feed_slug": "wwwxiangshit-b775d4",
+      "feed_title": "响石潭",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 2
+    },
+    {
+      "guid": "https://www.3v.hk/post/74",
+      "title": "从个站商店关站，看独立博客聚合站的黄昏",
+      "link": "https://www.3v.hk/post/74",
+      "author": "",
+      "published": "2026-12-26T12:27:00+00:00",
+      "summary": "<p>今天看到个站商店的运营小彦宣布关站了，像一场演出结束后的例行谢幕。</p>\n<p>但读完通告你会发现，它早就不打算再演了。流量五六年前就开始减少；到今天基本只有RSS的功能比较有用；程序还是好几年前的框架；站长自己也很少看RSS了，没心思升级维护。再加上很多人自己做聚合站、互相分流，App、微信、抖音又把传统网站的位置占了。最后数据库被攻击，小彦干脆借这个由头关站，把服务器腾出来做新项目。</p>\n<p></p>\n<p>行吧，说白了，这不是被攻击打死的。一个几年不更新、自己都不用的程序，会员的密码和邮箱存放在里面，本来就没有人维护。密码加了盐、不是整库、只涉及少量数据，这些说法只能说明这次运气好一点，不能当安慰。站一关，用户连登录和改密码的地方都没有，这才是真正的问题。</p>\n<p>这两年做聚合站的人实在太多了，收几个RSS，抓几张截图，拼成一个目录，就觉得自己是入口。可凭什么让人来？名单是自动抓的，审核是随缘的，站长自己都不看，读者又凭什么留下来？独立博客本来数量就有限，被一堆半死不活的站一分，谁也没吃饱。个站商店不是第一个，也不会是最后一个。</p>\n<p>独立博客本身没事。写字的人还在写，域名还在续费，更新照旧。消失的是这些站：它们没想清楚自己凭什么被访问，只是把RSS搬到网页上，再挂个名字，然后等流量自己来。</p>\n<p>谢幕这个词听着体面，但前提是台上真有戏。演了几年都没人看，灯早就暗了，再出来鞠个躬，算不上谢幕。</p>\n<p>这种站少一个，不冤。</p>",
+      "feed_slug": "www3vhk-b45ca9",
+      "feed_title": "允赫先森'sBlog",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 2
+    },
+    {
+      "guid": "https://liangmouyin.com/blog/2026-blog-review-gemini/",
+      "title": "2026 年度博客研究报告（Gemini 版）",
+      "link": "https://liangmouyin.com/blog/2026-blog-review-gemini/",
+      "author": "",
+      "published": "2026-12-26T12:00:42+00:00",
+      "summary": "<p><figure>\n</figure>\n</p>\n<p>年初的 1 月 2 日，梁三川（当时还叫梁某银）写了一篇两千四百多字的长文，把自己一年来攒下的日常方法整整齐齐列成了<a href=\"https://liangmouyin.com/blog/21-habits-to-reduce-cognitive-load/\">《2025年，切实降低我思维负荷的21个习惯》</a>；年末的 12 月 23 日，他写的却是另一篇两千八百多字的长文——<a href=\"https://liangmouyin.com/blog/books-i-didnt-finish-in-2026/\">《2026 年没读完的书》</a>，老老实实交代了十三本半途而废的书。</p>\n<p>如果把 2026 年近五十万字的公开写作压成一条主线，这两篇文章恰好卡住了头尾：<strong>这一年里，他把注意力从「打磨一套更聪明、更高效的系统」，慢慢撤回到了「具体、会出错、无法完全优化的生活现场」。</strong></p>\n<p><em>基于 <code>liangmouyin.com</code> 2026 年截至 12 月 25 日全部 358 篇公开博文、24 条 Sparks 及 2024–2025 历史语料的独立文本研究。</em></p>\n<div>\n<div>\n<span>358</span>\n<span>篇年度公开博文</span>\n<span>截至 12 月 25 日，全站累计 1,032 篇</span>\n</div>\n<div>\n<span>486,301</span>\n<span>字符年度写作量</span>\n<span>约 48.6 万字符 · Hugo 词数 420,112</span>\n</div>\n<div>\n<span>99.7%</span>\n<span>年度日更覆盖率</span>\n<span>359 天仅缺更 1 天（7 月 7 日）</span>\n</div>\n<div>\n<span>187</span>\n<span>天年内最长连更</span>\n<span>2026-01-01 至 07-06，上半年零中断</span>\n</div>\n</div>\n<h2>一、数字里的三条暗线</h2>\n<p>先看硬数据。2026 年截至 12 月 25 日，这个站点共发出 <strong>358 篇</strong>正式博文（无草稿、无跳过加密篇），覆盖 359 天里的 358 天，日更覆盖率 <strong>99.7%</strong>。全年唯一一次缺更落在 <strong>7 月 7 日</strong>——前一天刚写完<a href=\"https://liangmouyin.com/blog/system-assumes-im-a-worldcup-audience/\">《被推送成世界杯观众》</a>，次日就在<a href=\"https://liangmouyin.com/blog/the-day-i-broke-my-streak/\">《断片断更日》</a>里如实交代了随同事聚餐喝断片的前因后果。也正是这一晚，终结了他 2026 年自 1 月 1 日延续至 7 月 6 日、长达 <strong>187 天</strong>的年内连续日更；按他在<a href=\"https://liangmouyin.com/blog/the-1000th-post/\">《第一千天，第一千篇》</a>里的自述，这也是自 2024 年 3 月 21 日开启日更以来唯一一次真正的断更（博客早期归档因少量公众号旧文未完全同步，日期略有缺口）。</p>\n<p>体量上，2026 年写下 <strong>486,301</strong> 个非空白字符（按 Hugo「中日韩汉字 + 英文词」口径为 <strong>420,112 字</strong>），仅这一年就占到全站历史总字数（1,032 篇 / 1,258,837 字符）的 <strong>38.6%</strong>。超过一半的文章落在 <strong>1,000–1,499 字符</strong>（185 篇，占 51.7%），其余为 600 字符以下 1 篇（最短 573 字，<a href=\"https://liangmouyin.com/blog/tissue-in-the-washing-machine/\">《洗衣机里的纸屑》</a>）、600–999 字符 67 篇、1,500–1,999 字符 77 篇、2,000 字符以上 28 篇（最长 4,709 字，<a href=\"https://liangmouyin.com/blog/death-new-life-and-continuity/\">《死亡、新生与连续》</a>）。</p>\n<figure>\n<div>\n<p>2026 年月度总字符数与发文节奏</p>\n<span>单位：字符（12 月截至 25 日）</span>\n</div>\n<figcaption>5 月（45,596 字符）、7 月（45,382 字符，篇均 1,513 全年最高）与 9 月（44,914 字符，中位数 1,488 全年最高）构成三座高峰；4 月选题枯竭与 8 月住院九天落在两处低谷。按季度计，Q3（91 篇 / 129,814 字符）为全年体量与篇均双峰。</figcaption>\n</figure>\n<p>把 2024、2025、2026 三年放到同一张表里，加上上下半年核心词的提及率漂移，真正有意思的<strong>三条暗线</strong>会自己跳出来：</p>\n<div>\n<table>\n<thead>\n<tr>\n<th>年份</th>\n<th>篇数</th>\n<th>总字符</th>\n<th>篇均</th>\n<th>中位数</th>\n<th>高频标签 Top 5</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>2024</td>\n<td>300</td>\n<td>336,371</td>\n<td>1,121</td>\n<td>1,026</td>\n<td>生活随笔 (100)、方法论 (47)、观点 (46)、写作 (32)、观后感 (22)</td>\n</tr>\n<tr>\n<td>2025</td>\n<td>359</td>\n<td>419,610</td>\n<td>1,169</td>\n<td>1,103</td>\n<td>生活随笔 (43)、方法论 (32)、观点 (26)、写作 (21)、消费决策 (15)</td>\n</tr>\n<tr>\n<td>2026*</td>\n<td>358</td>\n<td>486,301</td>\n<td>1,358</td>\n<td>1,258</td>\n<td>生活随笔 (161)、AI (33)、写作 (18)、读书记 (12)、工具 / 健康 (各 11)</td>\n</tr>\n</tbody>\n</table>\n</div>\n<ol>\n<li><strong>「讲道理」退场，文章越写越实</strong>：2024 年还高居二、三位的「方法论」（47 篇）和「观点」（46 篇），2025 年降至 32 篇与 26 篇，2026 年几乎消失——「方法论」只剩 3 篇，「观点」跌出前 30。与此同时，篇均字数连续三年稳步拉长（1,121 → 1,169 → 1,358），「生活随笔」涨到 161 篇（下半年 109 篇，超过上半年的两倍），全年 11 篇「健康」标签<strong>全部落在下半年</strong>。</li>\n<li><strong>媒介主场的历史性交叉</strong>：2025 年 7 月，他在<a href=\"https://liangmouyin.com/blog/250701-share-my-blog/\">《分享一下我的博客》</a>里还把公众号称作「大本营」，把博客比作「偶尔去呼吸自由空气的露营地」。一年多后，数据记录了彻底的反转——「公众号」的提及率从 2025 年的 <strong>24.2%</strong> 跌至 2026 上半年的 <strong>16.0%</strong>、下半年的 <strong>9.6%</strong>；而「博客」从 2024 年的 1.3%、2025 年的 6.1%，在 2026 下半年跃升至 <strong>14.7%</strong>，正式反超公众号。全年还有 <strong>95 篇</strong>博文主动插入了 <strong>160 条站内旧文链接</strong>，站内正在长出可见的互文根系。</li>\n<li><strong>下半年向「肉身现场」大迁徙</strong>：上半年高频的「工具」「方法」「基金」「焦虑」在下半年集体回落，而「猫」「博客」「房间」「身体」「徒步/观鸟」全线走高——几乎清一色指向屏幕之外、必须肉身在场的东西。</li>\n</ol>\n<figure>\n<div>\n<p>2026 上下半年核心词文档覆盖率变化（5 升 5 降）</p>\n<span>H1 181 篇 vs. H2 177 篇（每篇是否至少出现一次）</span>\n</div>\n<div>\n<span><i></i>上半年（1–6 月）</span>\n<span><i></i>下半年（7–12 月）</span>\n</div>\n<p>下半年显著上升 · 回到具身现场与独立主场</p>\n<div>\n<span>猫</span>\n<div>\n<div><span>H1</span><div><div></div></div><span>2.2%</span></div>\n<div><span>H2</span><div><div></div></div><span>14.7%</span></div>\n</div>\n</div>\n<div>\n<span>博客</span>\n<div>\n<div><span>H1</span><div><div></div></div><span>6.6%</span></div>\n<div><span>H2</span><div><div></div></div><span>14.7%</span></div>\n</div>\n</div>\n<div>\n<span>房间</span>\n<div>\n<div><span>H1</span><div><div></div></div><span>12.7%</span></div>\n<div><span>H2</span><div><div></div></div><span>19.8%</span></div>\n</div>\n</div>\n<div>\n<span>徒步/观鸟</span>\n<div>\n<div><span>H1</span><div><div></div></div><span>1.1%</span></div>\n<div><span>H2</span><div><div></div></div><span>7.9%</span></div>\n</div>\n</div>\n<div>\n<span>身体</span>\n<div>\n<div><span>H1</span><div><div></div></div><span>10.5%</span></div>\n<div><span>H2</span><div><div></div></div><span>16.4%</span></div>\n</div>\n</div>\n<p>下半年显著回落 · 工具、方法与焦虑退潮</p>\n<div>\n<span>工具</span>\n<div>\n<div><span>H1</span><div><div></div></div><span>29.8%</span></div>\n<div><span>H2</span><div><div></div></div><span>21.5%</span></div>\n</div>\n</div>\n<div>\n<span>方法</span>\n<div>\n<div><span>H1</span><div><div></div></div><span>24.3%</span></div>\n<div><span>H2</span><div><div></div></div><span>16.9%</span></div>\n</div>\n</div>\n<div>\n<span>公众号</span>\n<div>\n<div><span>H1</span><div><div></div></div><span>16.0%</span></div>\n<div><span>H2</span><div><div></div></div><span>9.6%</span></div>\n</div>\n</div>\n<div>\n<span>基金</span>\n<div>\n<div><span>H1</span><div><div></div></div><span>6.1%</span></div>\n<div><span>H2</span><div><div></div></div><span>0.6%</span></div>\n</div>\n</div>\n<div>\n<span>焦虑</span>\n<div>\n<div><span>H1</span><div><div></div></div><span>14.4%</span></div>\n<div><span>H2</span><div><div></div></div><span>10.2%</span></div>\n</div>\n</div>\n<figcaption>注：「徒步/观鸟」按文档去重并集统计（H1 2/181 篇，H2 14/177 篇）；同趋势词中，健身（3.3% → 8.5%）、住院（0.0% → 9.0%）、康哥（5.0% → 11.9%）同步上升，Claude（12.7% → 7.3%）、赚钱（7.2% → 2.3%）与 AI（32.6% → 28.2%，全年仍高达 30.4%）同步回落。</figcaption>\n</figure>\n<h2>二、被七八月劈开的一年</h2>\n<p>如果按自然季度均匀切开，反倒会看淡梁三川 2026 年真正的转折力道。通读全部 358 篇后会发现，这一年是被<strong>七八月的连续现实击穿</strong>一分为二的。</p>\n<h3>上半场：把生活装进系统</h3>\n<p>年初的梁三川，身上还带着很强的「系统搭建者」惯性。1 月他试水花园式写作、摘手环、退订滴答清单、把手机调成黑白灰度，一边在读者提醒卧室健康隐患后迅速出掉打印机（见<a href=\"https://liangmouyin.com/blog/why-i-sold-my-printer/\">《我为什么卖掉了打印机？》</a>），一边打破过往保守立场，大比例买进美股与股票型基金。</p>\n<p>2 月返乡贵州过年带来第一次撞击：平日基本烟酒不沾的他，回老家喝了四次酒断片两次，却也交出了全年最沉静的乡土双篇——克制改造欲的<a href=\"https://liangmouyin.com/blog/cultivating-humility-in-hometown/\">《回村修行》</a>与记录布依族祭祖的<a href=\"https://liangmouyin.com/blog/offering-food-and-forgetting/\">《贡饭与遗忘》</a>。节后复工，面对 OpenClaw、Claude Code Skills 等新概念，他在<a href=\"https://liangmouyin.com/blog/escaping-groundhog-day/\">《跳出土拨鼠之日》</a>里第一次写出「马车夫看到汽车司机谈发动机」的掉队感。</p>\n<p>于是 3 到 6 月成了全年工程密度最高的四个月：订阅 Claude Pro 重写博客自研主题 <code>lmy</code>、平静跨过连更两年、折腾 LaunchBar 与 Homebrew、5 月集齐国外 AI 御三家会员、一天半上线搁置十三年的塔罗牌小站「牌间」，5 月底更用 Codex 熬夜把三百多篇公众号旧文全量迁回博客，文章数一夜翻倍至 751 篇。</p>\n<p>但也是在这波狂飙里，刹车信号一个接一个亮起：Claude 账号在 5 月 14 日突遭封禁；用 Codex 复刻 TaskPaper 翻车；折腾两个月 Agent 屡屡犯病后，他在 6 月 30 日交出上半场最清醒的总结——<a href=\"https://liangmouyin.com/blog/automation-needs-less-ai-not-more/\">《自动化这件事，AI 越少越好》</a>。</p>\n<h3>七八月：现实连续敲门</h3>\n<p>真正改写全年基调的，是 7 月 5 日到 8 月 31 日这短短八周：</p>\n<ul>\n<li><strong>7 月 5 日</strong>：拒绝 AI 摘要，硬啃 Transformer 底层交出近三千字的<a href=\"https://liangmouyin.com/blog/grinding-ai-fundamentals-brain-is-growing/\">《啃了一天 AI 底层，好像要长脑子了》</a>。</li>\n<li><strong>7 月 7–9 日</strong>：酒后断片带来全年唯一一次断更；两天后合租室友从楼梯间抱回一只弃猫，他在<a href=\"https://liangmouyin.com/blog/the-cat-in-the-kitchen/\">《厨房里的猫》</a>末尾第一次公开发问：「如果明年再写《连更三年》，我会不会心虚？」</li>\n<li><strong>7 月 17 日</strong>：导出网购消费数据交给 AI 分析，收到一句贯穿全年的刺评——<strong>「把不断优化工具，当成真正开始生活」</strong>。</li>\n<li><strong>7 月 26 日 &amp; 30 日</strong>：清理通讯录停在已故的「伯伯」上，写下全年最长的 4,709 字生死散文<a href=\"https://liangmouyin.com/blog/death-new-life-and-continuity/\">《死亡、新生与连续》</a>；四天后写下给职场提效神话泼冷水的<a href=\"https://liangmouyin.com/blog/the-better-i-use-ai-the-more-work-i-get/\">《越会用 AI，工作越多》</a>。</li>\n<li><strong>8 月 1–10 日</strong>：人生首次住院检查连住九天。双臂抽血、病房失眠、用 ChatGPT 读检验单缓解未知恐惧、目睹年轻肾衰竭病友，出院次日借",
+      "feed_slug": "liangmouyinc-0bdc20",
+      "feed_title": "梁三川",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 13
+    },
+    {
+      "guid": "https://liangmouyin.com/blog/a-simple-everyday-meal/",
+      "title": "一种纯过日子的饭",
+      "link": "https://liangmouyin.com/blog/a-simple-everyday-meal/",
+      "author": "",
+      "published": "2026-12-26T12:00:42+00:00",
+      "summary": "<p><figure>\n</figure>\n</p>\n<p>自从朋友给我几袋牛肉丸后，我周末不想点外卖或者下馆子时，就会做一种纯过日子的饭。前阵子我执着于减脂，牛肉丸尽管含有不少脂肪，属于可以接受范围，我偶尔也当作减脂餐来吃。</p>\n<p>我最近两周感冒，今天才觉得好了九成，健身房便也没去，减脂餐更是没怎么做，可牛肉丸得吃啊。深圳最近降温后，每当我想在家随便做一顿饭满足基础温饱时，食材一定有牛肉丸。</p>\n<p>用牛肉丸做饭实在太简单。一顿标准的饭无非是有蔬菜、肉类和碳水，而一袋牛肉丸就已经可以撑起一顿饭所需要的蛋白质，后来我去附近超市买一把蔬菜，碳水则会买面条、河粉，最近我发现有家卖蔬菜的小店，门口有一箱馒头，买一棵生菜和一个馒头后，就能凑成一顿。</p>\n<p>做法极为简单，锅里放水烧开，把牛肉丸撇进锅，这时等它慢慢煮散并漂起来。这个过程大概十分钟，已经足以把蔬菜洗净摘好，去掉烂菜叶，而主食如果是馒头就很简单，放在碗里用微波炉高火叮几分钟（不过需要放点水，避免被蒸干后又热又硬，我今天是用汤泡软吃的）。待牛肉丸都浮到水面后，蔬菜直接塞到小锅里，菜叶变色后也就完工。</p>\n<p>如果想再补充一点营养，可以卧一个鸡蛋在里面，需要等牛肉丸煮到一半时，开小火把鸡蛋打进去，避免煮散。出锅时洒一点黑胡椒粉调味，如果喜欢吃辣椒可用小碗装些辣椒粉或剁椒，配上主食就能解决一餐。</p>\n<p>我周末时几乎每天都会这么吃一顿，营养俱全，吃得极为舒心。现在牛肉丸已经吃得只剩一袋，我估计要再补些货备用，用它做饭实在方便。这么吃也不担心会腻，毕竟也只有周末时我才有空这么做。</p>\n<p>肉菜尽在一锅的好处是做起来简单，吃得干净，洗碗时更是省心省力。而且它并不囿于单一食材，生菜可以换成娃娃菜、小白菜，牛肉丸换成其他肉类（只是在调味上需要换下花样，毕竟牛肉丸是自带调味，煮了后汤也有几分味道），主食也能粉、米、面、土豆、红薯、馒头交替来。</p>\n<p>这有两种叫法，一个是懒人，另一个是纯过日子，尽管从生活方式上两者并无区别。更懒一点我可以点外卖，这样就不必冒着冷风去小店买菜，也不用在冷水里面洗菜；但我想着一天都没出门，吃过一顿早午饭，晚上如果再瘫在床上我无法接受，念及还有牛肉丸，干脆下楼吧。</p>\n<p>本来我还想更懒一点，直接买速冻水饺，煮完就能吃。由于众所周知的原因，我把水饺从购物车里删除，发现还是自己做比较健康。我吃起来并不觉得难吃，水煮蔬菜在贵州本来就是基础操作，比较经典的是素瓜豆（嫩南瓜、四季豆等蔬菜全部水煮，然后蘸糊辣椒水就是绝好的一道菜），但是在深圳我就无力复刻，只能做一顿很过日子的饭糊口。</p>\n<p>做饭简单的好处是容易上手，很快就解决一顿，有厨艺好的人可以做更复杂的饭，偶尔我会买鸡胸肉、虾仁等做减脂餐，这个难度不高，只是需要提前准备。现在我连减脂餐也不做了，只要把日子过到明年就好。</p>\n<hr /><p>本文首发于<a href=\"https://liangmouyin.com/\">梁三川的博客</a>，如需讨论可到<a href=\"https://liangmouyin.com/blog/a-simple-everyday-meal/\">原文留言</a>。</p>",
+      "feed_slug": "liangmouyinc-0bdc20",
+      "feed_title": "梁三川",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 4
+    },
+    {
+      "guid": "https://zhujay.com/blog/blog_detail.html?id=1313",
+      "title": "我的2026 | 有人走了，有人还在",
+      "link": "https://zhujay.com/blog/blog_detail.html?id=1313",
+      "author": "虫虫",
+      "published": "2026-12-26T11:48:26+00:00",
+      "summary": "作者在2026年经历了母亲离世、自己确诊高血压并坚持减重，同时照顾年迈父亲；博客迎来二十周年，完成改版并上线积分、徽章猎人、呆呆农场等社群功能；全年多次短途旅行，多邻国打卡2000天。回顾失去与坚持并存的一年，期许2027年家人平安、管好身体、继续写作折腾。",
+      "feed_slug": "zhujaycom-8d5d07",
+      "feed_title": "朱小呆",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://vind.ink/Status/722.html",
+      "title": "友链清理通知",
+      "link": "https://vind.ink/Status/722.html",
+      "author": "Vind🌙",
+      "published": "2026-12-26T09:23:07+00:00",
+      "summary": "计划下周清理友链，大概是在1月1日前完成。本次将要清理掉如下几种情况： 超过3个月都没有更新的博客；\n部分与本博主思想价值观不符的站点；\n部分一直很“技术”的AI发文，几乎看不见站长自己想法、经历等信息的网站；\n和我并不熟悉，几乎没有什么联系交流回访留言的文章。 需要说明： 我这是一个偏向于生活、兴趣爱好、故事经历方面的博客网站。我希望看到的友链也是同类型。可以有很多信息技术、开发编程、AI 使用相关文章，但不能全都是。而不是那种都是很AI化、很技术化的教程、知识库。所以我将要清理一部分（具体多少我不知道）都没有什么真实的生活和工作经历方面的友链。\n还有我希望的友链，都是活生生的博主，是互相认识，经常联系，走访的，才是“友”，而不是加了个链接，结果都没... <a href=\"https://vind.ink/Status/722.html\">阅读全文</a>",
+      "feed_slug": "vindink-a64730",
+      "feed_title": "风·墨",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://www.weiwenchao.com/3126.html",
+      "title": "《I Know, I feel No》",
+      "link": "https://www.weiwenchao.com/3126.html",
+      "author": "魏文超",
+      "published": "2026-12-26T08:13:00+00:00",
+      "summary": "《I Know, I feel No》\n——《飞越疯人院》观后感\n26 年 12 月 24 日晚，在北京怀柔 NBIC 集体宿舍的床上，在简易支架上的二手笔记本电脑上，我看完了...",
+      "feed_slug": "wwwweiwencha-a96928",
+      "feed_title": "魏文超",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://www.pgoj.top/archives/e-ping-chen-lao-zong.html",
+      "title": "对老总无知或者恶意的评价",
+      "link": "https://www.pgoj.top/archives/e-ping-chen-lao-zong.html",
+      "author": "",
+      "published": "2026-12-26T07:04:48+00:00",
+      "summary": "在视频评论区，看到有人说“陈毅写的诗和张宗昌有的一比，他跟张宗昌应该很有共同语言”，还引了“一切机械化、一切电动化、一切自动化，都要按一下”，说这是陈毅写的歌颂现代化的诗。看了颇为不平。 我辈上学时学过陈毅元帅的《青松》：“大雪压青松，青松挺且直。要知松高洁，待到雪化时。”诗句虽然近乎白话，但一“压”一“挺”，把雪的暴虐与松的抗争写得十分鲜活。记忆中还有两首：“断头今日意如何？创业艰难百战多。此去...",
+      "feed_slug": "wwwpgojtop-7a25b5",
+      "feed_title": "平哥偶记",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://www.seis-jun.xyz/blog/2026-12-26-better-call-saul-s03e09.html",
+      "title": "风骚律师s03e09",
+      "link": "https://www.seis-jun.xyz/blog/2026-12-26-better-call-saul-s03e09.html",
+      "author": "",
+      "published": "2026-12-26T03:18:50+00:00",
+      "summary": "<p>糟糕，和编剧同频了一会儿。当然不一定是同频，是编剧给的暗示太多，或者套路看多了。 咱们继续说小 Kim（小金），开头又去接了个挖油的案子。在油田谈完以后，Kim 的车前轮打滑了，她找来木板垫着，然后使劲推了一会儿把车推出坑。然后车子往前跑，差点撞上炼油塔，结果她赶上了。 这肯定是在暗示点什么啊！ 然后她回去事务所慌忙准...</p>",
+      "feed_slug": "wwwseisjunxy-f2f4d8",
+      "feed_title": "SEISAMUSE",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://www.seis-jun.xyz/blog/2026-12-26-this-paper-has-been-deleted.html",
+      "title": "这篇文章已被删除",
+      "link": "https://www.seis-jun.xyz/blog/2026-12-26-this-paper-has-been-deleted.html",
+      "author": "",
+      "published": "2026-12-25T23:40:43+00:00",
+      "summary": "<p>楼主 发表于 2026-12-26 07:30:43 查看：1314 回复：20 该帖已被作者删除。 --- 1楼 9527 07:40 沙发。围观。看戏……快搬小凳子。 2楼 改邪归郑 07:45 妈耶，这是能说的吗？楼主怕不是吃了豹子胆了？我觉得要凉。楼主小心被请去喝茶。 3楼 毛发条橙 07:51 支持楼主，说出...</p>",
+      "feed_slug": "wwwseisjunxy-f2f4d8",
+      "feed_title": "SEISAMUSE",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://tumutanzi.com/archives/17675/",
+      "title": "土木坛子47876条博客评论用户画像分析",
+      "link": "https://tumutanzi.com/archives/17675/",
+      "author": "",
+      "published": "2026-12-25T16:00:00+00:00",
+      "summary": "<p></p>\n<p>土木坛子的<a href=\"https://tumutanzi.com/archives/5947/\">第一篇博文</a>到现在已经20年了，这些年，朋友们在我的博客网站上和我进行了大量的分享交流——有些人甚至以为本网站是论坛，感谢你们的陪伴！</p>\n<p>我现在利用人工智能的数据处理分析能力，基于原WordPress导出来的MYSQL历史评论数据库：2010—2026年，从以下几个角度分析本博客的读者群体，看能否发现一些有趣的事情：</p>",
+      "feed_slug": "tumutanzicom-650d11",
+      "feed_title": "土木坛子",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://liangmouyin.com/blog/xiren-3-three-sketches/",
+      "title": "地球是围着钟楼转的",
+      "link": "https://liangmouyin.com/blog/xiren-3-three-sketches/",
+      "author": "",
+      "published": "2026-12-25T13:00:00+00:00",
+      "summary": "<p><figure>\n</figure>\n</p>\n<p>我现在期待周五除了有周末外，还有《喜人奇妙夜三》。《喜三》能给我一种纯粹的快乐，我平常极少看综艺，而现在看喜三就有种学生时代看综艺的乐趣，没有目的，就是好笑。</p>\n<p>今天我间歇性看完三个小品，午休看完土豆李飞的《土豆学习法》。太怪了，真的太怪了，我完全想象不到世界上会有这样的喜剧，我一个纯文科生，对化学一窍不通，但是《土豆学习法》利用羞耻感来记住知识的技巧，让人看得更为羞耻。</p>\n<p>我非常怕尴尬的东西，大多时候察觉到就会快进或者撇开不看。但是这部属于很尬，但又让人忍不住要看，最后吕严的梗一出来我顿时乐了，要不是午休同事们都在睡觉，我估计会笑出声来。现在的风格还是带点唱跳，我还是不太习惯，可能更喜欢土豆和吕严那种一本正经却又荒诞不经的风格。总体而言我挺喜欢这部作品，它足够讨巧。</p>\n<p>第二个是我下班通勤看的，小帅宝的《日心说》。它是和上面的《土豆学习法》打 PK，我看完后的感想是土豆凉了。《日心说》属于很板正的喜剧，但又少了说教味，它是用布鲁诺捍卫日心说的底来展开，在剧情里是高海宝支持日心说而被关入监牢，这时候还比较正常。</p>\n<p>谁知道日心说是为了和其他观点做对比：「地球是围着钟楼转的」，还有更离谱的「大辣椒进化论」，越到中途就越觉得荒诞古怪。可没想到收尾非常好，真正做到起承转合，角色们在最后一幕聚拢在一起，由高海宝敲钟喊出那些振聋发聩的话。我很喜欢。</p>\n<p>最后一个是李川张维威的《御电记》。这一季李川给人不少惊喜，终于不再是油腻霸总，上次的《白云苍》我就欣赏得不行，但凡是养过狗的都能感动得稀里糊涂，这次的《御电记》李川演的是魔尊。最初我好奇为什么是魔尊，后面发现是和吴尊做押韵，没想到张维威突然对口型唱了几句「我说过，我不闪躲，我非要这么做」。</p>\n<p>等等，这歌怎么这么耳熟，但我又想不起是什么。等到结尾张李两人对话时，BGM 徐徐响起，我冥思苦想，最后发现是《仙剑三》的歌，至于是哪首我已经记不清，当即凭借着刚才的记忆搜索第一句歌词，于是得出答案：张芸京《偏爱》，那就不奇怪了。</p>\n<p>这部的反差主要靠李川这个角色闯入现代、对一切都感到陌生来展开，笑点也多集中在这里。但魔尊李川的目的是要找到逍遥仙尊，结果发现已经转世为电工。我姑且理解为是借鉴《仙剑三》的剧情设计，魔尊重楼也是寻找飞蓬许多年，就是想要重新和他打一架，谁知道现在的飞蓬是一个贪财且市井气十足的伙计。</p>\n<p>这三部都让我感到一些惊喜，周五的快乐大抵是从这里来的。</p>\n<hr /><p>本文首发于<a href=\"https://liangmouyin.com/\">梁三川的博客</a>，如需讨论可到<a href=\"https://liangmouyin.com/blog/xiren-3-three-sketches/\">原文留言</a>。</p>",
+      "feed_slug": "liangmouyinc-0bdc20",
+      "feed_title": "梁三川",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 3
+    },
+    {
+      "guid": "https://zhujay.com/talk/talk_detail.html?id=1311",
+      "title": "博客全新改版迎接新年",
+      "link": "https://zhujay.com/talk/talk_detail.html?id=1311",
+      "author": "虫虫",
+      "published": "2026-12-25T11:05:44+00:00",
+      "summary": "博客全新改版，今天正式上线进行测试，欢迎大家多多给予反馈。原本不想折腾改版之事，但手痒痒啊，主打一个折腾不息嘛，折腾折腾就折腾出来了。新版更多的还是由WORKBUDDY辅助我完成的，真心给力啊。之前一直用的deepseek，经常把我往沟里带。现在开始弃之deepseek，它现在因为算力不足，各种作怪，毕竟免费嘛。",
+      "feed_slug": "zhujaycom-8d5d07",
+      "feed_title": "朱小呆",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://www.3v.hk/post/73",
+      "title": "哎，腾讯Qclaw停运了",
+      "link": "https://www.3v.hk/post/73",
+      "author": "",
+      "published": "2026-12-25T08:57:00+00:00",
+      "summary": "<p>腾讯的 QClaw 停运了。从 3 月全量公测到 12 月 24 日，前后差不多 9 个月。</p>\n<p>行吧，又一个“龙虾”凉了。</p>\n<p>它是基于 OpenClaw 打造的本地 AI 助手，支持通过微信远程指挥电脑处理文件这些任务。腾讯给的停运原因是业务发展调整——注意，这次停的是 QClaw，不是所有“龙虾”产品。别一听停运就以为整个赛道塌了，没那么夸张。<br />\n<br />\n用过的朋友留意两件事：</p>\n<ul><li>客户端还保留备份文件下载功能，2027 年 3 月 24 日 0 点前，可以下载配置、记忆和对话记录等数据；</li><li>已购买但没用完的有效订阅和积分包，可以按规则申请退款。</li></ul>\n<p>比起“养虾热不热”，我更关注的是：工具停了之后，自己的数据和工作流程能不能顺利带走。</p>\n<p>说白了，工具来来去去，今天火的东西明天可能就没了。平时多留一份本地备份，换工具时也能少折腾一点🤔</p>",
+      "feed_slug": "www3vhk-b45ca9",
+      "feed_title": "允赫先森'sBlog",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://freemind.pluskid.org/books/2026-annual-book-list/",
+      "title": "2026 年度书单",
+      "link": "https://freemind.pluskid.org/books/2026-annual-book-list/",
+      "author": "",
+      "published": "2026-12-25T08:00:00+00:00",
+      "summary": "<p>今年读了 40 本书（实体书 26 本，电子书 14 本），总量与前两年相比有所回升，另外还看了 55 本漫画（日文 53 + 中文 2）。下图是历年数据统计：</p>\n<figure>\n</figure>\n<p>评分方面持续走低，去年已经没有六星好评的书了，今年居然只有一本五星好评，我在写本文整理自己之前的评分和书评草稿的时候也有点疑惑其中好几本书自己为什么当时会给那个分数，哈哈。不过评分原本就是很主观又易变的因素，而且每一本书都有自己独特的优点和缺点，全部压缩成一个 rating 本身就是一个非常 ill defined 的过程，仅供参考啦。总之先介绍几本非虚构类图书，勉强算旅行文学：</p>\n<figure>\n<div>\n<figure>\n<a></a>\n</figure>\n<figure>\n<a></a>\n</figure>\n<figure>\n<a></a>\n</figure>\n</div>\n</figure>\n<p><span></span>《<a href=\"https://book.douban.com/subject/3547608/\">Down and Out in Paris and London</a>》，中文通常译作《巴黎伦敦落魄记》，是乔治·奥威尔在巴黎和伦敦底层的生活经历，一开始阴差阳错地在“旅行书”的分类区看到它，所以对内容展开有点小意外，作者在巴黎生活，虽然也比较穷，写的东西能发表的不多，但偶尔靠教英语课也还能有一些收入。一系列意外事件让他一下子变得几乎身无分文，很快就要吃不起饭了，不得不开始一系列四处碰壁地去找任何能找到的工作。从这里直到他后来在巴黎底层餐馆干每天 17 小时高强度劳工的经历看起来都还时不时透出一些幽默感让人觉得有趣，我似乎也还是当作“旅行书”在看作者描述在一个广为人知的城市但却不广为人知的社会圈子里的故事。</p>\n<p>直到后来我突然发现这其实并不是一本小说，而是基于作者真实经历写成的自传类作品的时候，阅读体验就增加了许多不适，特别是到后面奥威尔辗转到伦敦和伦敦街头的流浪汉们一起生活的经历，抛开贫穷饥饿睡眠不足这些问题，更有许多让人备受屈辱的经历。</p>\n<p>当然奥威尔那个时候虽然还未出道（“奥威尔”这个笔名第一次使用是在这本书）也确实很穷，但和真正的社会底层人并不能完全等同。不过他确确实实地去和他们一起经历和生活，并将其记录下来，这已经是非常难能可贵的了。巴黎和伦敦最底层人们的生活状态，也许到现在已经很不一样了，但这个群体直到今天也还在不断地被隔离被误解。在这本书里奥威尔给我们展示了这个群体里一些鲜活的角色——其实他们就和社会其他阶层的人一样都是平凡人，有人自卑有人狡猾，有人慷慨有人傲气，有人乐观有人麻木。</p>\n<p><span></span>《<a href=\"https://book.douban.com/subject/6712255/\">天真的人类学家</a>》是一位人类学家在非洲喀麦隆多瓦悠人村落两次进行田野工作的经历。同样是真实经历并且有很多惨惨的遭遇，这本书和奥威尔那本基调完全不同，可以说是大爆笑，一方面也归功于作者幽默的文笔，以及无敌好的心态，在经历各种悲惨事件之后居然没有原地崩溃，还去了第二次。另一方面确实与这样完全不了解的文化群体打交道是一件新鲜的事情，特别是以往很多我们关于“原始部落”的刻板印象都被一一破除。比如热爱并与大自然和谐相处，擅长打猎、追踪等……结果多瓦悠人直接把政府发放的杀虫剂倒到河里来“捕鱼”，而且对脚印的辨别能力止步于人类脚印和摩托车轮胎印的区别上……总之很感谢作者把这些经历整理成轻松易读的书，让人不用去经历同样的惨状也可以一窥多瓦悠人的社会与生活。这大概也算是人类学研究成果的一种吧，类似于科普读物。很好奇当地的迷你牛到底是什么样的。</p>\n<p><span></span>《<a href=\"https://book.douban.com/subject/36553453/\">徒步丝绸之路Ⅰ：穿越安纳托利亚</a>》一位法国退休记者徒步重走丝绸之路，本书是第一段旅程，穿越安纳托利亚的记录。当时约为 1999 年前后，许多道路、沿途补给、住宿等设施并不适合徒步，导航自然没有 GPS，纸质地图上也存在各种有意无意的错误和遗漏，当时土耳其政府和库尔德工人党 (PKK) 的长期武装冲突和政治局势正在经历重要转折（PKK 领导人被捕接受审讯），完全说不上太平，还有各种被偷、被骗、被抢劫甚至谋杀、食物中毒、甚至被卡车撞死、被坎高牧羊犬（Kangal Shepherd Dog）咬死的风险。在这样的情况下选择徒步，与其说是不明智，简直就是在作死。</p>\n<p>作者其实也知道这些危险，因为从出发前到旅途中他都不停地收到人们的忠告，并且他自己也确确实实亲身体验了许多意外和危险情况，甚至多次有生命危险。那为什么还要去做这样的事呢？作者给出的动机就烂大街的“寻找活着的意义”，不过作者并不是年轻气盛头脑发热，年逾六十的他经历退休、孩子长大离家、妻子和母亲离世等事件，确确实实是在经历人生中一段非常艰难的时期，而他给出的启程的理由其实他自己也并不完全确定，也许这段旅程本身同时也是寻找理由的过程。</p>\n<p>从旅途中的叙述也可以看出来，作者确实也一直在思考这个问题，并且一直在危险和坚持之间很纠结。甚至有一阵在比较不太平的区域是天快黑时先搭车到大一点的镇上住宿，第二天再搭返程车回到昨天的地方继续走。坚持要用自己的双脚来丈量路线，看一看自己走过的每一寸土地，但其实很多时候是走在荒凉的田野，甚至国道之上。但我们是不是不应该指望每一分钟的人生都是无比充实的，不应奢求每一份努力都立刻有所回报，更不应由于“白费劲”的存在就拒绝去努力和尝试？</p>\n<p>多次遭遇偷窃、抢劫甚至生命危险，但同时也有不计报酬提供时间、热汤，有时还有床铺的人们，这一趟旅程，犹如一段真正的人生旅途，很难用一句话去总结出来。</p>\n<p>抛开“为什么”的问题，仅从读者的角度，这一段旅途还是满有看头的，特别是在真人真事的背景下，许多意外情节和展开很有紧张感。途中也有不少只是在荒野或国道上走路，偶尔碰到几个人，无非就是喝茶，问几个（连作者自己都吐槽老生常谈的）诸如从哪里来，去哪里之类的问题，从“情节”上来说可以说是乏善可陈，不过作者文笔还不错，中间也穿插了不少自己的反思。所以整体阅读体验还是很有趣的。</p>\n<p>作者选择丝绸之路是因为这条路线连接了不同的文明与文化，承载了数千年的历史，虽然在数百年前就已经逐渐失去原本的意义，但沿途仍然可以看到一些驿站建筑 (Caravanserai) 遗迹，以及长期文化交融给沿途人们的生活、饮食、语言、宗教等各方面带来的影响等。不过作者应该不是做这方面的学术研究的，更重要的问题是语言不通，虽然有做过一点土耳其语的基本准备，并且沿途逐步有所提升，但除了碰到少数能熟练使用英文或者法语的人的情况，基本上无法进行很深入的交流。所以从读者的角度，这本书并不能提供太多旁观者所能直接得到的关于丝绸之路“现状”或“遗风”的信息，它仍然主要是一本旅行文学，真正的主体仍然是作者自己内心的探寻。</p>\n<figure>\n<div>\n<figure>\n<a></a>\n</figure>\n<figure>\n<a></a>\n</figure>\n<figure>\n<a></a>\n</figure>\n</div>\n</figure>\n<p><span></span>《<a href=\"https://book.douban.com/subject/3199806/\">こころ</a>》是夏目漱石的经典作品，上学的时候日语老师推荐过，但还好那个时候没读，应该看起来挺吃力吧。一百年前的日语在用词方面和现在有一些差别，虽然没有现代日语那样满屏片假名的蹩脚发音外语词那么令人抓狂，但又从另一个层面上有些难读。所以读到一半停下来先去看了中文翻译版《<a href=\"https://book.douban.com/subject/35336609/\">心</a>》再回来重读的。而《心》也是我今年唯一真正打到 <span></span> 的书，看来自己对日文作品里非常细腻的部分的理解能力还有待提升。</p>\n<p>书里的人以现在的行为标准来看大概属于过于纠结的傻子吧，但那个年代的道德观念和行为准则和现在是很不同的。而且抛开故事本身，我想这个书最大的优点应该是它对于充满纠结与矛盾的人的内心的一种极其真切的剖析和细腻的描绘，这大概是本书标题取为《心》的原因吧。</p>\n<p><span></span>《<a href=\"https://book.douban.com/subject/6920199/\">津軽</a>》是日本另一位文学巨匠太宰治的作品。在日本东北地区旅行的时候得知北段一片地域古名叫津軽（与北海道相望的海域叫津軽海峡），觉得名字很好听，而且连车站卖的零食糕点也有做成太宰治的这本书模样的，后来在青森一位老爷爷经营的旧书店里看到就买了一本。</p>\n<p>阅读过程中感觉到的日文变迁和《こころ》很类似，大概既有几十年的语言变化也有文学作品和通俗小说之间的区别，遣词造句更复杂，相比于现代日文书大量片假名词汇，这里经常一整页只会碰到一两个片假名，更常见的是汉字词汇。</p>\n<p>我对成书的时代背景的日本国内状态没有太多了解，也没有读过太宰的其他作品，所以并没有因为一种先入为主的印象而带来的反差体验，读起来这本书就是一位思绪细腻的人多年之后回到故乡游历的书。一方面是因为接到了写书任务，作为一项“任务”而启程，所以书里也有穿插比较多的当地历史地理相关的文献式叙述，个人觉得读起来比较枯燥；但另一方面也能隐约看见太宰自己内心的矛盾（也许对他家庭、家族和成长经历有所了解的话会更容易明白这些情绪的由来），有一些腼腆甚至有一些胆怯，似乎全靠了“任务”这个借口才让他顺利地开始并走完这段归乡之旅的感觉。</p>\n<p>当然实际的旅程、和友人以及一些亲人相见其实有各种温暖的故事。我觉得最好玩的是他花大价钱买了大鲷鱼，带了好远很想和友人一起以一种豪迈的方式整条吃，结果由于沟通失误被切片了，很懊恼的故事。当然最经典的故事还是他与小时候照顾自己的保姆阿竹相见的场景了，同时表现了太宰自己的自卑和疏离感和阿竹身上所表现出来的，太宰这趟旅途试图寻找的“ 津軽人”那种质朴的精神。</p>\n<figure>\n<div>\n<figure>\n<a></a>\n</figure>\n<figure>\n<a></a>\n</figure>\n<figure>\n<a></a>\n</figure>\n</div>\n</figure>\n<p><span></span>《<a href=\"https://book.douban.com/subject/36448199/\">少年来了</a>》是前年诺奖得主韓江基于光州事件的小说，看起来很沉重，甚至会做噩梦，但作者的文笔真是非常厉害，从时间线来看几乎是乱序，但却没有任何一点不流畅感，完全是娓娓道来，仿佛时间在作者手里并不是一个需要遵循的宇宙准则，而是给故事增加风味的佐料。</p>\n<p><span></span>《<a href=\"https://book.douban.com/subject/36136689/\">人类灭绝</a>》是一本科幻小说，作者做了很多调查，跨越了很多学科，当然也导致不少 bug（比如被动接收信号的 gps 定位设备并不会被反向定位；再比如直接从损坏的磁盘里提取出未经加密的 one time pad 的片段，用来解密部分内容），但整体读起来也更像“真实”的科幻的感觉，至少作者这样写科幻的态度非常值得赞赏。</p>\n<p>不过写作本身变成了短板，有更多值得改进的地方，故事有点老套大片的感觉，人物也不太饱满。</p>\n<p><span></span>《<a href=\"https://book.douban.com/subject/36104107/\">长安的荔枝</a>》从现代工程思维的角度去写将新鲜荔枝送到长安这个古代物流问题，包括保鲜、线路规划和调度、意外和容错等，放到唐代的背景下，再配合上一点点传统历史小说里的那些权谋、政治之类的元素，成为一个新颖有趣的组合。我觉得最可贵的是整体篇幅恰到好处，既足以将人物和故事刻画得比较饱满，又控制在几种不同元素之间混搭还不至于出现过重的违和感的程度，对比同名改编电视剧尤其明显——后者大量注水之后已经完全看不出任何特色了。</p>\n<figure>\n<div>\n<figure>\n<a></a>\n</figure>\n<figure>\n<a></a>\n</figure>\n<figure>\n<a></a>\n</figure>\n</div>\n</figure>\n<p><span></span>《<a href=\"https://book.douban.com/subject/35319722/\">我是漫画家</a>》是手冢治虫自传，文风很易读也很搞笑，把自己的形象刻画得很鲜活，不过读起来时间线有点晕。</p>\n<p>手冢作为战后日本漫画的重要革新者，将电影的镜头意识、节奏和长篇叙事等手法引入漫画创作，推动了现代漫画的发展。与此同时，剧画的兴起为漫画带来了更写实的表现方式、更成人化的题材和不同的叙事追求，也对手冢产生了巨大冲击。手冢一方面受到挑战，另一方面也在自己的创作中不断吸收新的表达方式。两种传统与此后多代漫画家的探索共同塑造了现代日本漫画的面貌，和典型的美漫港漫及欧漫的风格形成了强烈对比。</p>\n<p>看着这一段历史逐渐展开还蛮振奋人心的，而且是日本战后重建的特殊时代背景，也有一些不太了解的生活状态的描写。不过其实从历史的角度来看内容并不完整，因为完全没有提手冢后期封神的作品《火鸟》，查了一下原来这本自传发表时间起始挺早的，手冢原本计划还要写第二部的。所以当时其实正是手冢被“剧画革命”的崛起猛锤得彻夜失眠，在人生低谷的时期，要看后续的历史进程，还得另外找其它资料。</p>\n<p>除了漫画，手冢还特别醉心于动画，或者说那才是他的本命（另外他还有正经医学博士学位），年轻时拿着自己的画去应聘动画公司，被拒绝，说他的画有个性表达，更适合漫画而不是大规模协作的动画。成名以后逐渐有机会参与到动画电影制作中，比如《西遊記》，但大型动画公司里的复杂团队协作，以及作品要经过太多人的建议和修改到最后面目全非这件事情让他很崩溃。决心拼命画漫画赚钱好有钱自己开公司做动画，就是后来的虫制作。</p>\n<p>感觉他是一个很能分清理想和现实并（尝试）在其中找到平衡点的人，比如在创作大众化作品的同时，还专门创立了单独的漫画杂志 COM 用来刊登自己和其它人创作的实验性作品。当然很多这样的探索和尝试也并不是一帆风顺，读这样的传记也能让我们看到被称为（漫画之）神的人其实也和大家一样是普通人。</p>\n<p><span></span>《<a href=\"https://book.douban.com/subject/26903740/\">The Enigma of Reason</a>》是探讨人类“推理”能力的书。“理性”或者“推理能力”通常是被比较普遍接受的一个人类所独有的特性。相比于普通动物受到直觉、情绪和本能的趋势，人类会在更高层面上进行理性推理，并到达真实。然而事实真的是如此吗？本书通过大量论证给出了一个相反的观点：（人类的）推理并不是一个用来独立推演发现真实的算法引擎，而是一种社交技能，让人类可以解释和正当化自己的行为，说服他人，同时评估他人给出的理由，并由此进行声望管理，从而更有效地实现群体协作。</p>\n<p>首先需要区分 inference 和 reason 的区别——在很多语言里这两者之间的界限其实很模糊，当然这里并不是探讨文字游戏，而是试图区分两种不同的生物机能。书里定义的 inference 是动物所共有的行为：例如通过视觉、听觉的信号评估食物、危险、导航等，可以是很简单的反应，也可以是很复杂的判断。书里有一个例子是你和你爸通电话，听到对方声音的一瞬间你就知道他心情很差，或者是喝醉了——这是一个很复杂的情景判断。他和 reason 的区别在于我们是 intuitively 得到这个结论的，如果非要反推其“道理”，我们可能会尝试从对方说话的声调、语气、话题等角来给出一些理由，但通常并不容易给出一个规则或者算法能（让另一个无关的人或计算机来）做出同样的判断。</p>\n<p>而 reason 和 inference 的区别正在于后者：我们会开始寻找理由 (reason，比较混乱的是英文里动词“推理”和名词“理由”都是 reason），在“结论”之外，我们会寻求支持或反对某个结论的理由。本书所持的观点是：reason (推理)其实是人类进化出来用于处理 reason (理由)的特殊机制（并不是一个数学或者算法层面的通用推演机制）。</p>\n<p>诚然人类历史上有很多伟大的 thinker，通过严密的推理探寻宇宙真理，推动着科学的进步与发展。然而绝大部分的“普通人”并非如此，书里列举了很多心理学和认知科学实验，结论几乎无一不证明了普通人的推理 (reason) 充满了各种逻辑漏洞和认知偏差；即便是历史上著名的思维严密的科学家身上也会见到各种不合理的论断。为什么会这样呢？因为推理并非是我们想象中那样引导我们到达真理的大路。</p>\n<p>书里提到的一个观察是：很多时候推理其实是事后寻找理由的过程，有点像律师辩护，并不是中立地调查所有线索理解事实的真相，而更多的是找到一个合理的陈述 (narrative) 可以正当化已经发生的行为。这使得推理在发现真相方面比较无力，但在群体生活中却扮演很重要的功能。我们给出的理由潜在地暗示了我们的行为准则——在将来类似情况下我们会做出类似的反应，这让他人可以对我们进行评估，协商相互对对方的预期，从而实现在复杂的社会协作。</p>\n<p>推理在社会关系中的另一个重要任务是议论 (argumentation)，因为信息交换是社群的重要基石，但传递信息的人可能会有意或无意地传达扭曲甚至错误的信息，所以有效的信息传递通常需要可靠的信任体系。但通过给出让自己的观点看起来更可信的理由，信息传递人可以在即使没有既定的信任体系的前提下，也能让听众通过判断信息背后的理由 (reason) 来得到一个可信度评估，从而实现更加畅通的信息交流。</p>\n<p>显然这样的可信度评估很显然并不是绝对客观的，并且很容易被操控，各种广告和政治宣传都是很好的例子，也再次证明 reason 机制和“到达真理”并不是一路的。而反过来，如果从社交的角度去理解推理，那心理学上发现的很多人类推理的“漏洞”又都可以变得情有可原了。例如最有名的 <a href=\"https://en.wikipedia.org/wiki/Confirmation_bias\">Confirmation Bias</a>，或者叫 myside bias，如果放到“律师辩护”的框架下，其实是非常自然且有效的机制。并且在 argumentation 的框架下，各自 bias 的理由会被别人质疑，通过群组讨论和迭代最终会得到更好的论证（很多实验表明群体推理比一个人独自推理效果好很",
+      "feed_slug": "freemindplus-608138",
+      "feed_title": "Free Mind",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 22
+    },
+    {
+      "guid": "https://xinsenz.com/?p=3277",
+      "title": "以后体力活会不会越来越值钱？",
+      "link": "https://xinsenz.com/archives/3277.html",
+      "author": "Xinsenz",
+      "published": "2026-12-25T02:44:29+00:00",
+      "summary": "这个想法，在我的脑海里一闪而过。前段时间写一篇关于Ai带来的爽感的文章，然后最近通过Ai又小折腾了一些小内容， […]",
+      "feed_slug": "xinsenzcom-26606d",
+      "feed_title": "星辰茶话",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://n2g.cn/posts/ai-visiting-friends/",
+      "title": "最近让 AI 干了件小事",
+      "link": "https://n2g.cn/posts/ai-visiting-friends/",
+      "author": "",
+      "published": "2026-12-25T01:00:00+00:00",
+      "summary": "翻友链发现好些朋友的博客很久没进去了，索性让 Muse 每天替我去转一圈，留言，回来讲讲。",
+      "feed_slug": "n2gcn-9d9575",
+      "feed_title": "Xio's",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://n2g.cn/posts/betkill-ai-consensus/",
+      "title": "当一群 AI 开始争论同一件事",
+      "link": "https://n2g.cn/posts/betkill-ai-consensus/",
+      "author": "",
+      "published": "2026-12-25T00:00:00+00:00",
+      "summary": "最近又折腾了一个网站，叫胜负之间。如果让不同的 AI 围绕同一个问题独立研究、相互质疑，最终达成共识，会发生什么？",
+      "feed_slug": "n2gcn-9d9575",
+      "feed_title": "Xio's",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://www.seis-jun.xyz/blog/2026-12-25-yesterday.html",
+      "title": "昨天",
+      "link": "https://www.seis-jun.xyz/blog/2026-12-25-yesterday.html",
+      "author": "",
+      "published": "2026-12-24T23:40:43+00:00",
+      "summary": "<p>昨天，他路过了咖啡厅，愣了好一会儿神。她坐在新婚车子里，路过了咖啡厅，心里空了一阵。 昨天，他睡了一整天觉。她和小张约会了一整天。 昨天，他睡了一整天觉。她和闺蜜逛了一整天街。 昨天，他打了一晚上游戏，但他平时不打游戏。她终于睡了个好觉。 昨天，她和他先后从民政局婚姻登记处大门出来。两人各领了一个红本本。她上了一辆车，...</p>",
+      "feed_slug": "wwwseisjunxy-f2f4d8",
+      "feed_title": "SEISAMUSE",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://tumutanzi.com/archives/17674/",
+      "title": "不同券商的分红预扣税率不太一样",
+      "link": "https://tumutanzi.com/archives/17674/",
+      "author": "",
+      "published": "2026-12-24T16:00:00+00:00",
+      "summary": "<p></p>\n<p>不同的券商，对税务的处理规则可能不一样，比如说对ETF基金的分红预扣税率。</p>\n<p>我分别在<a href=\"https://h5.fotechwealth.com/pages/startAccount.html?channel=030001&amp;aeCode=B2&amp;invitationCode=UCVAXT&amp;langType=zhCn\">香港复星证券</a>、<a href=\"https://tumutanzi.com/archives/17628\">香港众安银行</a>以及美国嘉信理财上购买了一点ETF产品，涵盖美国超短期<a href=\"https://tumutanzi.com/archives/17670/\">国债</a>ETF、标普500 ETF以及一些宽基指数ETF，最近分别收到了它们发放的分红。</p>",
+      "feed_slug": "tumutanzicom-650d11",
+      "feed_title": "土木坛子",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    }
+  ]
+}
