@@ -243,7 +243,6 @@
 :INTERVAL: 14400
 :END:
 建于2008年，记录生活。
-
 ** [[https://tumutanzi.com][土木坛子]]
 :PROPERTIES:
 :URL: https://tumutanzi.com/index.xml
@@ -251,7 +250,6 @@
 :INTERVAL: 14400
 :END:
 一个长期主义个人博客。
-
 ** [[https://n2g.cn][Xio's]] :80后:
 :PROPERTIES:
 :URL: https://n2g.cn/rss.xml
@@ -259,7 +257,6 @@
 :INTERVAL: 14400
 :END:
 80后，狮子座，蜀国人。
-
 ** [[https://dreams.plus][Lex Blog]]
 :PROPERTIES:
 :URL: https://dreams.plus/rss.xml
@@ -267,6 +264,34 @@
 :INTERVAL: 14400
 :END:
 z世代青年。
+** [[https://cbc688.com][CRIVU]]
+:PROPERTIES:
+:URL: https://cbc688.com/rss.xml
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+一个喜欢京剧的年轻人。
+** [[https://blog.farmostwood.net][木遥的窗子]]
+:PROPERTIES:
+:URL: https://blog.farmostwood.net/feed/
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+读书、生活、小说。
+** [[https://cavill.site][栖迟处]]
+:PROPERTIES:
+:URL: https://cavill.site/rss.xml
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+大学生，读书、思考。
+** [[https://www.tianxianzi.me][天仙子]]
+:PROPERTIES:
+:URL: https://tianxianzi.me/index.xml
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+中生代二次元，喜欢阅读、观影、看番、喝酒、旅游。
 
 * 博客聚集 :noexport:
 阅读各博客聚集的精选文章。
