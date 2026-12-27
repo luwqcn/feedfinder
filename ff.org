@@ -260,6 +260,14 @@
 :END:
 80后，狮子座，蜀国人。
 
+** [[https://dreams.plus][Lex Blog]]
+:PROPERTIES:
+:URL: https://dreams.plus/rss.xml
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+z世代青年。
+
 * 博客聚集 :noexport:
 阅读各博客聚集的精选文章。
 ** [[https://www.foreverblog.cn][十年之约]]
