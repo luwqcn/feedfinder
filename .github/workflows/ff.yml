@@ -61,7 +61,7 @@ jobs:
       - name: 解析 / 抓取 / 生成
         id: sync
         env:
-          FF_SITE_URL: https://ff.luwq.cn
+          FF_SITE_URL: https://ff.osla.cn
           FF_PYTHON: python
           FF_SOURCE: ${{ github.workspace }}/ff.org
         run: bash scripts/ff_run.sh

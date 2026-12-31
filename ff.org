@@ -292,6 +292,48 @@ z世代青年。
 :INTERVAL: 14400
 :END:
 中生代二次元，喜欢阅读、观影、看番、喝酒、旅游。
+** [[https://www.weisay.com][威言威语]]
+:PROPERTIES:
+:URL: https://www.weisay.com/blog/feed
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+诞生于2007年的博客。
+** [[https://zhou.ge][忆往事]] :80后:
+:PROPERTIES:
+:URL: https://zhou.ge/feed/
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+周姓，80后，客家人。
+** [[https://chidd.net][伪医生律师的博客]] :80后:
+:PROPERTIES:
+:URL: https://chidd.net/feed/
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+陈大猫，80后，不是医生，不是律师。
+** [[https://whitebear.im][I'M WHITEBEAR]]
+:PROPERTIES:
+:URL: https://whitebear.im/feed/
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+白熊，BlogsClub博客俱乐部创办者。
+** [[https://blog.pursuitus.com][Ouroboros]]
+:PROPERTIES:
+:URL: https://blog.pursuitus.com/feed
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+建于2007年，游记、光影、技术。
+** [[https://laozhang.org][老张博客]] :80后:
+:PROPERTIES:
+:URL: https://laozhang.org/index.xml
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+老张，写了十几年的独立博客。
 
 * 博客聚集 :noexport:
 阅读各博客聚集的精选文章。
