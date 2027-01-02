@@ -1,0 +1,855 @@
+{
+  "meta": {
+    "title": "FeedFinder",
+    "description": "FeedFinder, 订阅自己喜欢阅读的博客。",
+    "site_url": "https://ff.osla.cn",
+    "built_at": "2027-01-02T15:01:36+00:00",
+    "fetched_at": "2027-01-02T15:00:41+00:00",
+    "total": 22
+  },
+  "categories": [
+    {
+      "name": "独立博客",
+      "slug": "indie",
+      "count": 22,
+      "description": "收集以生活、随笔、阅读等主题文章为主的博客，观人生百态。订阅地址皆从网站公开渠道获取，如有不便请通过<a href=\"mailto:lu@weiqiang.org\">邮件</a>联系删除。随机添加，无排名。"
+    }
+  ],
+  "feeds": [
+    {
+      "slug": "cbc688com-f4288a",
+      "title": "CRIVU",
+      "category": "独立博客",
+      "description": "一个喜欢京剧的年轻人。",
+      "tags": [],
+      "url": "https://cbc688.com/rss.xml",
+      "link": "https://cbc688.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "elizenme-3f6b54",
+      "title": "Elizen",
+      "category": "独立博客",
+      "description": "文字留下来，生活才有回声。",
+      "tags": [],
+      "url": "https://elizen.me/rss.xml",
+      "link": "https://elizen.me",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "freemindplus-608138",
+      "title": "Free Mind",
+      "category": "独立博客",
+      "description": "张驰原，大佬，技术为多。",
+      "tags": [],
+      "url": "https://freemind.pluskid.org/rss.xml",
+      "link": "https://freemind.pluskid.org",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "whitebearim-69807a",
+      "title": "I'M WHITEBEAR",
+      "category": "独立博客",
+      "description": "白熊，BlogsClub博客俱乐部创办者。",
+      "tags": [],
+      "url": "https://whitebear.im/feed/",
+      "link": "https://whitebear.im",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "lmsim-f59aa8",
+      "title": "LMS",
+      "category": "独立博客",
+      "description": "80后博主，很早就关注了。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://lms.im/feed",
+      "link": "https://lms.im",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "dreamsplus-c05e66",
+      "title": "Lex Blog",
+      "category": "独立博客",
+      "description": "z世代青年。",
+      "tags": [],
+      "url": "https://dreams.plus/rss.xml",
+      "link": "https://dreams.plus",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "blogpursuitu-4a1cc4",
+      "title": "Ouroboros",
+      "category": "独立博客",
+      "description": "建于2007年，游记、光影、技术。",
+      "tags": [],
+      "url": "https://blog.pursuitus.com/feed",
+      "link": "https://blog.pursuitus.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwseisjunxy-f2f4d8",
+      "title": "SEISAMUSE",
+      "category": "独立博客",
+      "description": "作者阿细，笔记、随笔、工作记账。",
+      "tags": [],
+      "url": "https://www.seis-jun.xyz/atom.xml",
+      "link": "https://www.seis-jun.xyz",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "taxodiumink-784421",
+      "title": "Taxodium",
+      "category": "独立博客",
+      "description": "技术、日常，emacs,等等，内容颇有质量。",
+      "tags": [],
+      "url": "https://taxodium.ink/rss.xml",
+      "link": "https://taxodium.ink",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "n2gcn-9d9575",
+      "title": "Xio's",
+      "category": "独立博客",
+      "description": "80后，狮子座，蜀国人。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://n2g.cn/rss.xml",
+      "link": "https://n2g.cn",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "chiddnet-f3f249",
+      "title": "伪医生律师的博客",
+      "category": "独立博客",
+      "description": "陈大猫，80后，不是医生，不是律师。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://chidd.net/feed/",
+      "link": "https://chidd.net",
+      "status": "error",
+      "enabled": 1
+    },
+    {
+      "slug": "www3vhk-b45ca9",
+      "title": "允赫先森'sBlog",
+      "category": "独立博客",
+      "description": "允赫先森，80后自由职业者。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://www.3v.hk/feed/",
+      "link": "https://www.3v.hk",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "liuzcn-016b0b",
+      "title": "刘郎阁",
+      "category": "独立博客",
+      "description": "生活与技术类文章。",
+      "tags": [],
+      "url": "https://liuz.cn/feed/",
+      "link": "https://liuz.cn",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "shitao5org-4cb7e4",
+      "title": "吴诗涛",
+      "category": "独立博客",
+      "description": "嘉兴人，极自律。",
+      "tags": [],
+      "url": "https://shitao5.org/index.xml",
+      "link": "https://shitao5.org",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "zhoutiancom-3bca8f",
+      "title": "周天记",
+      "category": "独立博客",
+      "description": "满心，90后，生活类博客。",
+      "tags": [],
+      "url": "https://zhoutian.com/rss.xml",
+      "link": "https://zhoutian.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwxiangshit-b775d4",
+      "title": "响石潭",
+      "category": "独立博客",
+      "description": "建于2008年，记录生活。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://www.xiangshitan.com/feed.php",
+      "link": "https://www.xiangshitan.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "tumutanzicom-650d11",
+      "title": "土木坛子",
+      "category": "独立博客",
+      "description": "一个长期主义个人博客。",
+      "tags": [],
+      "url": "https://tumutanzi.com/index.xml",
+      "link": "https://tumutanzi.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "tianxianzime-14876a",
+      "title": "天仙子",
+      "category": "独立博客",
+      "description": "中生代二次元，喜欢阅读、观影、看番、喝酒、旅游。",
+      "tags": [],
+      "url": "https://tianxianzi.me/index.xml",
+      "link": "https://www.tianxianzi.me",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wangyuruicom-23f93a",
+      "title": "太隐",
+      "category": "独立博客",
+      "description": "生活、随笔、哲思。",
+      "tags": [],
+      "url": "https://wangyurui.com/feed.xml",
+      "link": "https://wangyurui.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwweisaycom-d78485",
+      "title": "威言威语",
+      "category": "独立博客",
+      "description": "诞生于2007年的博客。",
+      "tags": [],
+      "url": "https://www.weisay.com/blog/feed",
+      "link": "https://www.weisay.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "xyzbzcn-15d4e1",
+      "title": "子夜松声",
+      "category": "独立博客",
+      "description": "网友小宋，生活博客。",
+      "tags": [],
+      "url": "https://xyzbz.cn/feed/",
+      "link": "https://xyzbz.cn",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwiyurencom-34a0d7",
+      "title": "山野愚人居",
+      "category": "独立博客",
+      "description": "80后，文字朴实，值得一读。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://www.iyuren.com/rss",
+      "link": "https://www.iyuren.com",
+      "status": "error",
+      "enabled": 1
+    },
+    {
+      "slug": "cuixipingcom-86a869",
+      "title": "崔话记",
+      "category": "独立博客",
+      "description": "老博客，内容丰富，温度深度兼具。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://cuixiping.com/blog/feed/",
+      "link": "https://cuixiping.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwpgojtop-7a25b5",
+      "title": "平哥偶记",
+      "category": "独立博客",
+      "description": "博客历程长，文字耐读。",
+      "tags": [],
+      "url": "https://www.pgoj.top/feed",
+      "link": "https://www.pgoj.top",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "zhouge-9131b4",
+      "title": "忆往事",
+      "category": "独立博客",
+      "description": "周姓，80后，客家人。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://zhou.ge/feed/",
+      "link": "https://zhou.ge",
+      "status": "error",
+      "enabled": 1
+    },
+    {
+      "slug": "mexu19com-fa9450",
+      "title": "我是军爸",
+      "category": "独立博客",
+      "description": "军爸，从事单片机编程教育行业。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://me.xu19.com/feed/",
+      "link": "https://me.xu19.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwskyuecom-cb7fe4",
+      "title": "拾月的博客",
+      "category": "独立博客",
+      "description": "90后，互联网行业从业。",
+      "tags": [],
+      "url": "https://www.skyue.com/feed/",
+      "link": "https://www.skyue.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "synyancn-41bc88",
+      "title": "旅行漫记",
+      "category": "独立博客",
+      "description": "摄影、旅行、博物馆，20多年老博客，阅之可增见闻。",
+      "tags": [],
+      "url": "https://synyan.cn/feed/",
+      "link": "https://synyan.cn",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "xinsenzcom-26606d",
+      "title": "星辰茶话",
+      "category": "独立博客",
+      "description": "一位80后的博客，生活方式。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://xinsenz.com/feed",
+      "link": "https://xinsenz.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "blogfarmostw-c7cd26",
+      "title": "木遥的窗子",
+      "category": "独立博客",
+      "description": "读书、生活、小说。",
+      "tags": [],
+      "url": "https://blog.farmostwood.net/feed/",
+      "link": "https://blog.farmostwood.net",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "zhujaycom-8d5d07",
+      "title": "朱小呆",
+      "category": "独立博客",
+      "description": "朱小呆，记录生活、分享美好。",
+      "tags": [],
+      "url": "https://zhujay.com/feed",
+      "link": "https://zhujay.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "lhcyorg-b8b0ba",
+      "title": "林海草原",
+      "category": "独立博客",
+      "description": "文字真诚。",
+      "tags": [],
+      "url": "https://lhcy.org/feed/",
+      "link": "https://lhcy.org",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "cavillsite-9a4a5e",
+      "title": "栖迟处",
+      "category": "独立博客",
+      "description": "大学生，读书、思考。",
+      "tags": [],
+      "url": "https://cavill.site/rss.xml",
+      "link": "https://cavill.site",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "liangmouyinc-0bdc20",
+      "title": "梁三川",
+      "category": "独立博客",
+      "description": "原名梁某银，日更，文笔不错。",
+      "tags": [],
+      "url": "https://liangmouyin.com/index.xml",
+      "link": "https://liangmouyin.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwleitaocn-956974",
+      "title": "水拍石",
+      "category": "独立博客",
+      "description": "生活感悟，内容丰富。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://www.leitao.cn/feed/",
+      "link": "https://www.leitao.cn",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "taozzac-3c47cb",
+      "title": "涛叔",
+      "category": "独立博客",
+      "description": "技术为主，但偶尔一篇生活文，能给人不少启发。",
+      "tags": [],
+      "url": "https://tao.zz.ac/feed.xml",
+      "link": "https://tao.zz.ac",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwzhyokcn-cc71ae",
+      "title": "秋記",
+      "category": "独立博客",
+      "description": "一个叛逆的八零后日常博客。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://www.zhyok.cn/feed/",
+      "link": "https://www.zhyok.cn",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "laozhangorg-f01719",
+      "title": "老张博客",
+      "category": "独立博客",
+      "description": "老张，写了十几年的独立博客。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://laozhang.org/index.xml",
+      "link": "https://laozhang.org",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "yihuiorg-78569d",
+      "title": "谢益辉",
+      "category": "独立博客",
+      "description": "大佬，善诗文。",
+      "tags": [],
+      "url": "https://yihui.org/cn/index.xml",
+      "link": "https://yihui.org",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwxianminor-143283",
+      "title": "贤民",
+      "category": "独立博客",
+      "description": "自学计算机技术的榜样。",
+      "tags": [],
+      "url": "https://www.xianmin.org/index.xml",
+      "link": "https://xianmin.org",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "hongtaohcom-f7d331",
+      "title": "郝鸿涛",
+      "category": "独立博客",
+      "description": "计算机博士，有随笔有技术教程，能学到不少。",
+      "tags": [],
+      "url": "https://hongtaoh.com/cn/index.xml",
+      "link": "https://hongtaoh.com/cn/",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "yayunet-344581",
+      "title": "雅余",
+      "category": "独立博客",
+      "description": "生活方式，极简，影像。",
+      "tags": [],
+      "url": "https://yayu.net/feed",
+      "link": "https://yayu.net",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "verskycom-552fad",
+      "title": "静水流渊",
+      "category": "独立博客",
+      "description": "刚开始独立博客时的一位博友，更新至今。",
+      "tags": [
+        "80后"
+      ],
+      "url": "http://versky.com/feed",
+      "link": "http://versky.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwjfsaycom-a8a69a",
+      "title": "静风说",
+      "category": "独立博客",
+      "description": "中年夫妻的日常生活。",
+      "tags": [],
+      "url": "https://www.jfsay.com/feed/",
+      "link": "https://www.jfsay.com",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "vindink-a64730",
+      "title": "风·影",
+      "category": "独立博客",
+      "description": "摄影、音乐、博客、生活。",
+      "tags": [],
+      "url": "https://Vind.ink/feed/",
+      "link": "https://vind.ink",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwmrhenet-76b94d",
+      "title": "飞絮落叶雪",
+      "category": "独立博客",
+      "description": "中年大叔老何。",
+      "tags": [],
+      "url": "https://www.mrhe.net/index.xml",
+      "link": "https://www.mrhe.net",
+      "status": "ok",
+      "enabled": 1
+    },
+    {
+      "slug": "wwwweiwencha-a96928",
+      "title": "魏文超",
+      "category": "独立博客",
+      "description": "生活记录，常有灵光一闪。",
+      "tags": [
+        "80后"
+      ],
+      "url": "https://www.weiwenchao.com/rss.xml",
+      "link": "https://weiwenchao.com",
+      "status": "error",
+      "enabled": 1
+    }
+  ],
+  "articles": [
+    {
+      "guid": "https://vind.ink/Status/734.html",
+      "title": "【投票】Logo 选哪个更好？",
+      "link": "https://vind.ink/Status/734.html",
+      "author": "Vind🌙",
+      "published": "2027-01-02T12:00:00+00:00",
+      "summary": "重新制作了2个Logo，看看大家喜欢哪种？图 2 已重新上传了。 Logo 1：“风”与“影”的元素更多一些，切合博客名称和主题。 Logo 2：更简洁、更清晰。 <a href=\"https://vind.ink/Status/734.html\">阅读全文</a>",
+      "feed_slug": "vindink-a64730",
+      "feed_title": "风·影",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://www.pgoj.top/archives/bei-ti-ye-xu-yao-tian-fen-yu-wu-xing.html",
+      "title": "背题也需要天份与悟性",
+      "link": "https://www.pgoj.top/archives/bei-ti-ye-xu-yao-tian-fen-yu-wu-xing.html",
+      "author": "",
+      "published": "2027-01-02T08:36:53+00:00",
+      "summary": "在社区看到一篇帖子，说“考高分，不需要高智商，不需要记忆力好，不需要熬时间，只需要背错题”。但凡上过高中，对整理错题、复习错题都不会陌生。毕竟，开学初准备笔记本、错题本，是多数高中老师的重要要求之一，尤其是数学、物理之类的理科。 若干年前，有段时间我和高中生接触较多。我发现，我接触到的所有听话、认真的学生都有笔记本、错题本，而且越认真的学生，笔记本、错题本整理得越详细、越条理分明。他们会把数学老师...",
+      "feed_slug": "wwwpgojtop-7a25b5",
+      "feed_title": "平哥偶记",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://www.seis-jun.xyz/blog/2027-01-02-wait-for-greenlight.html",
+      "title": "按喇叭的司机",
+      "link": "https://www.seis-jun.xyz/blog/2027-01-02-wait-for-greenlight.html",
+      "author": "",
+      "published": "2027-01-01T23:59:43+00:00",
+      "summary": "<p>昨天陪妻子去听新年音乐会，路上等了一个长达 10 分钟的红灯。 考虑到元旦出门的人比较多，沿途几个商圈的交通状况也不好预估，我们特意提前了不少时间出发。结果一路上出奇地顺畅，平时容易堵车的几个路段也都很通畅。按照当时的车速，即便到了目的地找停车位再耽搁一阵，时间上也绰绰有余。 我原本对自己昨天开车的心态还挺满意的。 途...</p>",
+      "feed_slug": "wwwseisjunxy-f2f4d8",
+      "feed_title": "SEISAMUSE",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://www.seis-jun.xyz/blog/2027-01-02-rest.html",
+      "title": "休息",
+      "link": "https://www.seis-jun.xyz/blog/2027-01-02-rest.html",
+      "author": "",
+      "published": "2027-01-01T23:40:43+00:00",
+      "summary": "<p>忙了一整年了，林算准备今天给自己放个假，啥都不干，只在家躺一整天。 “什么？老子才不累，天气正好，老子要去约会。” 林算把屋檐下的躺椅挪到了院子里，打算就此一躺，晒晒太阳，喝喝茶，其乐无穷。 “大好天气，我才不躺，小野子，你在哪儿，有没有听到谁在乱哔哔。快，帮我去请陈小姐。算了我们一起去。” 李野刚刚起床，揉了揉眼睛。...</p>",
+      "feed_slug": "wwwseisjunxy-f2f4d8",
+      "feed_title": "SEISAMUSE",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://taxodium.ink/61.html",
+      "title": "Zine#61 - 讓生活慢下來一些、Internet Friends、高能動性",
+      "link": "https://taxodium.ink/61.html",
+      "author": "",
+      "published": "2027-01-01T15:50:00+00:00",
+      "summary": "<div>\n<h1>Zine#61</h1>\n<p>讓生活慢下來一些、Internet Friends、高能動性</p>\n<p>\n🎵 地久天长 - 王忆灵\n</p>\n目錄\n<div>\n<ul>\n<li><a href=\"https://taxodium.ink/61.html\">News | Article</a></li>\n<li><a href=\"https://taxodium.ink/61.html\">Cool Bit</a></li>\n<li><a href=\"https://taxodium.ink/61.html\">Blog Related</a></li>\n<li><a href=\"https://taxodium.ink/61.html\">Tutorial | Resource</a></li>\n<li><a href=\"https://taxodium.ink/61.html\">Code Related</a></li>\n<li><a href=\"https://taxodium.ink/61.html\">AI Related</a>\n<ul>\n<li><a href=\"https://taxodium.ink/61.html\">Tutorial</a></li>\n<li><a href=\"https://taxodium.ink/61.html\">Tools</a></li>\n</ul>\n</li>\n<li><a href=\"https://taxodium.ink/61.html\">Tool | Library</a></li>\n<li><a href=\"https://taxodium.ink/61.html\">Emacs</a>\n<ul>\n<li><a href=\"https://taxodium.ink/61.html\">Packages</a></li>\n</ul>\n</li>\n<li><a href=\"https://taxodium.ink/61.html\">一些话 | 摘抄</a></li>\n<li><a href=\"https://taxodium.ink/61.html\">多媒体</a>\n<ul>\n<li><a href=\"https://taxodium.ink/61.html\">視頻</a></li>\n</ul>\n</li>\n</ul>\n</div>\n<p>\n嗨！好久不見，說起來十二月份完全沒寫一篇文章呢，然後就迎來新的一年了。\n</p>\n<p>\n新年快樂呀！ <span>ヾ(*´∀ ˋ*)ﾉ</span>\n</p>\n<p>\n這一期內容很多，慢慢看啦，希望你看很開心！ <span>(◍&#x27;◡&#x27;◍)</span>\n</p>\n<div>\n<h2>News | Article</h2>\n<div><ul>\n<li><p>\n<a href=\"https://thebeatlesneverbrokeup.com/\">The Beatles Never Broke Up…</a> by James Richards\n</p>\n<blockquote>\n<p>\n2009年9月9日，我經歷了一件至今仍難以置信的事。我得到了一卷卡帶，裡面收錄著一張從未發行的披頭四專輯。\n</p>\n<p>\n我不指望你會相信我遇到的事，換作是我也一樣不會信，但這就是為什麼我留下了那卷卡帶，作為我這段經歷真實存在的證據。\n</p>\n</blockquote>\n<p>\n專輯還不錯，我又去把 The Beatles 的專輯都找來聽了聽，還是很喜歡。在另一個平行時空，The Beatles 從未解散，他們全都還活著、健康，而且仍在巡演，真是太好了。<a href=\"https://thebeatlesneverbrokeup.com/story/\">卡帶的故事</a> 挺有趣的，去看看吧。\n</p></li>\n<li><p>\n<a href=\"https://roe.dev/blog/dont-be-nice\">Don&#x27;t be nice</a> by Daniel Roe\n</p>\n<p>\n對人友善是一種好的品質，但當對方踐踏了你的原則，就沒必要堅持友善了，而要堅決說不。做個好人，但不是一味衹會退讓。\n</p>\n<p>\n想起了王爾德寫的 <a href=\"https://www.douban.com/group/topic/39665080/?_i=1947097K3CNCQK\">忠實的朋友</a>，裡面的小漢斯把磨坊主當作朋友，而磨坊主卻只會利用小漢斯的友情壓榨他，最後小漢斯為了幫磨坊主而淹死了，磨坊主沒有一絲同情，還覺得自己虧了。為了自己認同的東西全力付出，我是認同的，但不應該盲目地付出。\n</p>\n<blockquote>\n<p>\n別太友善。\n</p>\n<p>\n很少有人知道，英文的「nice」（友善）源自拉丁文「nescius」，意思是「無知 (unaware)」。詞語的意思不一定和最初相同，但不知怎的，我覺得待人友善多少有點像這樣：把自己的意見往後收，為別人留出空間。\n</p>\n<p>\n但有時候，你不該一味地友善。\n</p>\n<p>\n<a href=\"https://roe.dev/blog/dont-be-nice\">Source</a>\n</p>\n</blockquote>\n<blockquote>\n<p>\n有時，某個政黨或某個人會選擇反對人類共同的價值觀，例如關懷、善意和包容的重要性，或是接納與自己不同的人。也許他們反對人人平等。也許他們認為有些人不配享有人權。\n</p>\n<p>\n遇到這種情況，拜託，別客氣了。不存在什麼「雙方都有道理」。\n</p>\n<p>\n<a href=\"https://roe.dev/blog/dont-be-nice\">Source</a>\n</p>\n</blockquote>\n<blockquote>\n<p>\nNice?\n</p>\n<p>\nIt&#x27;s better to be good.\n</p>\n<p>\n<a href=\"https://roe.dev/blog/dont-be-nice\">Source</a>\n</p>\n</blockquote></li>\n<li><p>\n<a href=\"https://irreal.org/blog/?p=14197\">A New Journelly Beta</a> by Irreal\n</p>\n<p>\n作者分享了 <a href=\"https://xenodium.com/journelly-for-ios\">Journelly</a> 的使用，它可以用 Org mode 或 markdown 記录󠄃笔記，操作簡單，不用登录󠄃，可以完全离綫使用，價格是 15 美元。我買來用了用，用它替代了 iPhone 上的原來的 Notes，它功能其實挺簡單的，輸入就像是發一條 Twitter，能編輯，能搜索，能够離線用也能用 iCloud 同步，也就這樣了。雖然簡單，但能隨時打開就寫，能方便地查找，能同步後用 Emacs 查看，對我來說也挺好用的。衹是我覺得有點貴。\n</p></li>\n<li><p>\n<a href=\"https://ayushithakkar.substack.com/p/how-to-find-meaning-in-ordinary-days\">how to find meaning in ordinary days</a> by Ayushi Thakkar\n</p>\n<p>\n有時會覺得現在的生活太平凡，太普通，不夠有「意義」，總是急匆匆地去做那些「有意義」的事，但其實慢下來，去感受平凡的生活，其中也是豐盈的。\n</p>\n<blockquote>\n<p>\n但我不再追逐超凡脫俗，而是開始留心身邊的一切。這麼做之後，我領悟到一件深刻卻靜謐的事：平凡並非空無一物，而是豐盈的。它承載著所有真實的事物：那些細微的舉動、無人察覺的選擇，以及那些在外人眼中平淡無奇，卻正悄悄堆疊成我真正能安身其中的人生的日子。只是我從前不夠專注，沒有察覺。\n</p>\n<p>\n<a href=\"https://ayushithakkar.substack.com/p/how-to-find-meaning-in-ordinary-days\">Source</a>\n</p>\n</blockquote>\n<p>\n文章分享了作者的一些心得，如何找到平凡的生活中的意義。\n</p>\n<blockquote>\n<p>\n不是所有的孤獨都需要被治癒。有些孤獨，只需要靜靜陪伴。\n</p>\n<p>\n<a href=\"https://ayushithakkar.substack.com/p/how-to-find-meaning-in-ordinary-days\">Source</a>\n</p>\n</blockquote>\n<blockquote>\n<p>\n我們以為，等到弄清一切之後，生命才會有意義。等到恍然大悟、突破瓶頸、重新塑造自我之後。<span>但人生大多數時光，都是在過程中度過的。是在還沒弄明白的階段。</span><span>是在你不確定自己在做什麼，卻還是繼續前進的時候</span>——照常生活、打掃公寓、回電給朋友、學著煮湯。這些事看起來不像一個故事，但它們就是故事的一部分。你正身在其中。總有一天，回頭看時你會明白：正是這段時光，讓其他一切成為可能。\n</p>\n<p>\n這才是真正的道理：意義不會透過盛大的舉動或戲劇性的時刻宣告自身。它沉澱在平凡日子的穩定節奏裡，沉澱在一次又一次溫柔而堅定地照顧自己的行動中，即使那看起來微不足道，甚至無人察覺。它存在於耐心的從容、在急著解決問題之前先允許自己感受的勇氣，以及對單純存在的默默珍惜之中——不完美、未完成，卻完整地活出人之所以為人。當我們不再追逐「更多」，願意讓平凡就足夠時，就會發現，我們一直都擁有自己尋覓的意義。只是得放慢腳步，才能看見。\n</p>\n<p>\n<a href=\"https://ayushithakkar.substack.com/p/how-to-find-meaning-in-ordinary-days\">Source</a>\n</p>\n</blockquote></li>\n<li><p>\n<a href=\"https://protesilaos.com/commentary/2026-12-22-learning-to-stop/\">Learning to stop</a> by Protesilaos\n</p>\n摘录\n<blockquote>\n<p>\n順帶一提，如果你真的去散步，務必放慢步調。不要慢跑。不要奔跑。不要氣喘吁吁。停止這種凡事都全力以赴的瘋狂。就只是走！這能教會身體保持耐心。它也有助於心靈拓展視野。<span>當一切都慢下來，我們會注意到環境中更多的細節。視野隨之開闊。</span>你如果曾搭過在高速公路上疾馳的車輛就知道：一切飛逝而過，你開得越快，一切就越是坍縮成地平線上的一個點。事物不再有形態。\n</p>\n<p>\n隨著視野開闊，我們可以停下來欣賞一片風景，或品味某件建築作品。<span>關鍵詞是「停下來」。</span>我們始終擁有這個選項，不過有意識且規律地實踐它有助於我們把點連成線。我們學會了在沒有任何壓力下處理事情有多麼重要。如果你從未以這裡所描述的方式在自己居住的地區散步，這麼做將幫助你發現一個全新的世界。這是一個一直以來都為你存在的世界，近得不可思議，卻又依然遙不可及，全因你的生活方式。\n</p>\n<p>\n我們如何看待世界，會影響我們對世界的體驗。如果你所擁有的是長年累月的壓力，其中有一部分是客觀的，例如你岌岌可危的財務狀況和苛刻的老闆，而另一部分則是你自己造成的，也就是你堅持維持的生活方式，以及你繼續做某些事情時那種漫不經心的態度。後者最終可能成為主要的促成因素，因為我們是習慣的動物，即使是那些最終對我們有害的活動；這些活動在某個時候可能原本是無害的，但我們從未費心去檢視。\n</p>\n<p>\n<span>放慢腳步能幫助你成為一個更沉靜、更穩定的自己。</span><span>利用這個機會關掉播客播放器。也不要聽音樂。</span><span>學會在沒有那些刺激的情況下運作。</span><span>有意識地選擇它們，而不是把它們當作背景噪音。</span>你不需要整天聽別人說話。斷開連結，讓自己沉浸在自然的節奏中。給身體機會重新發現它自己的機制，你會對它的力量感到驚奇。感受微風，讓這些元素提醒你，在你一直佔據的心靈空間之外，還有一個真實的世界。\n</p>\n<p>\n<a href=\"https://protesilaos.com/commentary/2026-12-22-learning-to-stop/\">Source</a>\n</p>\n</blockquote>\n<p>\n我在改變我的聴歌習慣，以前我總是無時無刻地在聴，把它們當作背景樂，但這會錯失很多歌曲中的細節。我現在還是會放背景樂，主要是聴 <a href=\"https://taxodium.ink/album-49.html\">Music For Programming</a>，它本來就是用作背景樂，不用我很用心地去聴。對於其它專輯，我盡量找時間專門來聴，認真地去感受音樂。\nEetu 寫的 <a href=\"https://moonwriting.blog/maybe-streaming-isnt-the-problem-with-our-music-consumption/\">Maybe streaming isn’t the problem with our music consumption</a> 也是類似的建議，重點不是媒介，而是要專心聴。\n</p></li>\n<li><p>\n<a href=\"https://deadoptic.com/blog/boredom.html\">Boredom Was the Secret Ingredient</a> by deadoptic\n</p>\n<p>\n現代人大多都離不開手機，手機大多就在手邊，只要有一點空檔就要拿起來刷，吃飯、散步也都要隨時拿出來看，手機就像是個黑洞，吞噬了所有的空閒，不斷地消耗注意力。就算不玩手機，人們也總想填滿空閉時間，總要做點什麼，「無聊」似乎變得很難获得了。缺少無聊的時間，總是要做些什麼，會有種停不下來，一直被赶著的感覺吧，偶尔也會覺得有些焦急，有點喘不過氣吧。不妨給自己留一些無聊的時間，讓自己能慢下來，給自己一些喘息的空間。\n</p>\n<blockquote>\n<p>\n如今，遺憾的是，我們都是大人了。我們得顧及工作、仰賴我們的家人、朋友，還有成年人得處理的那一長串雜事與任務。很多時候，只有在偶然間，我們的腦袋才能再次擁有那種從容、任思緒漫遊的空間：深夜大家都睡著時、獨自長途開車時，或是下起大雨的時候。\n</p>\n<p>\n我們喜歡那些時刻，因為世界終於不再向我們索取注意力。無聊只不過是同一種寧靜的白天版本：一段沒有安排的心靈空白，讓自己的念頭得以真正浮現。\n</p>\n<p>\n正如我先前寫過的（<a href=\"https://deadoptic.com/blog/the-night-feeling.html\">The Night Feeling</a> &amp; <a href=\"https://deadoptic.com/blog/nowhere-specifically.html\">Nowhere, Specifically</a>），在這些安靜的時光裡，我最能感到平靜。獨自待在宇宙的一角，會帶來一種奇異的溫暖。那感覺也許像是孤獨，卻其實是我們許久以來第一次瞥見喘息的機會。我們可以做自己，想做什麼就做什麼；閉上眼睛，不必看著別人；或是毫無拘束地朝任何方向跑去。這其中有一種不尋常的自由，而這份自由帶來無限的可能。\n</p>\n<p>\n留一點空間，讓什麼事都不發生。好事通常就在那樣的空白裡發生。\n</p>\n<p>\n<a href=\"https://deadoptic.com/blog/boredom.html\">Source</a>\n</p>\n</blockquote></li>\n<li><p>\n<a href=\"https://blog.jim-nielsen.com/2026/why-dad-didnt-have-cellphone/\">Why My Dad Didn’t Have a Cell Phone</a> by Jim Nielsen\n</p>\n<blockquote>\n<p>\n有天晚上全家一起吃飯時，我問：「爸，你為什麼沒有手機？」\n</p>\n<p>\n他回答：\n</p>\n<p>\n「我幹嘛要讓別人想什麼時候聯絡我，就什麼時候聯絡我？」\n</p>\n<p>\n<a href=\"https://blog.jim-nielsen.com/2026/why-dad-didnt-have-cellphone/\">Source</a>\n</p>\n</blockquote>\n<p>\n是啊，每天都被各種廣告和通知干擾，也會怕錯過一些消息所以不能把它丟一邊，總是時不時地打開看看。手機帶來的更多是干擾，是對注意力的搶奪，讓人感到焦慮。\n</p>\n<p>\n如果實在放不下手機，關閉大量無關緊要的應用通知（簡訊其實也可以關了）、刪除娛樂類軟體、螢幕設定成黑白、把手機反著放在桌面，都能一定程度上减少手機的干擾。\n</p></li>\n<li><p>\n<a href=\"https://taonaw.com/2026/10/14/its-time-to-wipe-my.html\">It&#x27;s Time to Wipe my Desktop</a> by The Art Of Not Asking Why\n</p>\n<p>\n偶爾可以試試重裝系統 (或是編輯器的配置)，重裝時不一定要還原成原來的樣子，也可以考慮衹保留常用的，那些想不起來的、不怎麼用到的就可以不管了，再次想起來再說。有點像給家裡偶爾做一次大掃除，扔掉那些堆積著的、不用的東西，重新調整一些佈局，給家裡騰出更多的空間。\n</p></li>\n<li><p>\n<a href=\"https://kaigulliksen.com/blog/youve-got-time-for-it/\">You&#x27;ve Got Time For It</a> by Kai Gulliksen\n</p>\n<p>\n不是沒有時間，而是沒有把事情放在心上，擺在較高的優先級上，於是總有能給自己找到各種藉口。\n</p>\n<p>\n記得每週鍛鍊身體，維持良好的體能，讓自己老了也能行動自如。\n</p></li>\n<li><p>\n<a href=\"https://vhbelvadi.com/overlooked-pages\">Flyleaves, foldouts and frontispieces</a> by V.H. Belvadi\n</p>\n<p>\n文章分享一些作者收集的 intentionally blank pages (刻意留白頁)，關於這個概念我最早是在",
+      "feed_slug": "taxodiumink-784421",
+      "feed_title": "Taxodium",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 15
+    },
+    {
+      "guid": "https://lms.im/magic/upgrade-a-wordpress-theme-end-of-2026/",
+      "title": "2026最后两天用AI升级了一下WordPress主题",
+      "link": "https://lms.im/magic/upgrade-a-wordpress-theme-end-of-2026/",
+      "author": "LMS",
+      "published": "2027-01-01T14:49:58+00:00",
+      "summary": "<p>2026年最后两天，<br />\n翻了博客关于页面里友情链接的博友，<br />\n看到人在加国的\n<a>Sherry</a>\n同学，<br />\n还在用我那个年代久远的 WordPress 主题 <strong>Happyet</strong>，<br />\n而且看着似乎布局有点问题，遂<br />\n从自己的 Github 仓库下载了这个主题，<br />\n然后打开<strong>豆包</strong>，<br />\n对，就是<strong>豆包</strong>，<br />\n输入了提示词条：帮忙重构优化一下 WordPress 主题，删除 bootstrap 框架和图标字体，至少适配 PHP 8.3，要求简洁、克制、优雅、大气。</p>\n<p>豆包一阵哐哐的造，还都是免费的。<br />\n经过几轮修改，许愿式主题升级终于搞定，<br />\n看了一下还可以，就联系了 Sherry 同学让她换上。<br />\n顺便又针对性的加了<strong>面包作品集</strong>、<strong>阅读观影记录</strong>、<strong>旅游图片墙</strong>等页面适配。<br />\n以及其他一些明暗切换的细节等。<br />\n整体勉强可用，完全适配还得她自己针对性修改优化一下。<br />\n比如<strong>旅游图片墙</strong>是按照分类及指定文章 ID 号，这个就要自己修改了。<br />\n如图（也可以去 Sherry 同学博客看）。</p>\n<p><figure><figcaption>Sherry 新主题博客截图</figcaption></figure></p>\n<p>具体功能升级和重构内容，可以去 Github 仓库看 README（都是AI帮忙写的）：\n<a>https://github.com/happyet/Happyet</a>\n</p>\n<p>哦，对了，AI 还帮忙搞定了在线升级主题的问题，<br />\n可以直接 WordPress 后台拉取 Github 仓库在线升级主题，<br />\n以前就想过这个方法，今天终于如愿以偿。</p>",
+      "feed_slug": "lmsim-f59aa8",
+      "feed_title": "LMS",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 2
+    },
+    {
+      "guid": "https://xinsenz.com/?p=3284",
+      "title": "2026年，还是简单总结一下吧",
+      "link": "https://xinsenz.com/archives/3284.html",
+      "author": "Xinsenz",
+      "published": "2027-01-01T12:42:36+00:00",
+      "summary": "2026年已过去，2027年已在眼前，还是对今年写博的情况做各总结吧，也算是一种记录。我让豆包帮我做了一下总结 […]",
+      "feed_slug": "xinsenzcom-26606d",
+      "feed_title": "星辰茶话",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://www.pgoj.top/archives/yang-li-yu-nong-li-de-xin-nian-zhi-zheng.html",
+      "title": "阳历与农历的新年之争",
+      "link": "https://www.pgoj.top/archives/yang-li-yu-nong-li-de-xin-nian-zhi-zheng.html",
+      "author": "",
+      "published": "2027-01-01T12:26:51+00:00",
+      "summary": "昨天下午，有同事说不知道今年商场有没有跨年活动。我说，还是你们年轻人好，对我这样的“老梆子”来说，零下十几度的半夜，给钱都不去。 早上，看到同事发了跨年的朋友圈。也不知道到底有多少人，反正商场周边的街道上都是黑压压的一片。倒计时结束，满天气球腾空而起，人群中发出阵阵欢呼。 倘若时间回退到我辈二三十岁的时候，也是这样的时代，我想自己也会是欢呼者之一。可惜，我们那时候没有这样的氛围与条件。事实上，以前...",
+      "feed_slug": "wwwpgojtop-7a25b5",
+      "feed_title": "平哥偶记",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://cavill.site/articles/the-butterfly-dream/",
+      "title": "庄生晓梦迷蝴蝶",
+      "link": "https://cavill.site/articles/the-butterfly-dream/",
+      "author": "",
+      "published": "2027-01-01T11:39:11+00:00",
+      "summary": "看过三版《倚天屠龙记》，我最偏爱 2001 年 TVB 版里黎姿饰演的赵敏。她对张无忌说的那句“你真是偏心”，也道出了我的心声。可我究竟是因为赵敏才喜欢黎姿，还是因为黎姿才偏爱赵敏？",
+      "feed_slug": "cavillsite-9a4a5e",
+      "feed_title": "栖迟处",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://www.seis-jun.xyz/blog/2027-01-01-better-call-saul-s04e01.html",
+      "title": "风骚律师s04e01",
+      "link": "https://www.seis-jun.xyz/blog/2027-01-01-better-call-saul-s04e01.html",
+      "author": "",
+      "published": "2027-01-01T07:13:46+00:00",
+      "summary": "<p>看到第四季了，对 Chuck 其实蛮舍不得的。有这样一个又爱又恨的老哥应该还是不错的吧。至少可以和他拌嘴，然后他还老想着要罩你，虽然这个罩有点猛了点。 没错，我上一季猜的对，Chuck 自我了断了。确实没想明白咋就那么容易了断。但一想，人其实挺脆弱的，也就碳基的身体加神经元的电信号。 这一集先从编剧角度说吧。如果一整集...</p>",
+      "feed_slug": "wwwseisjunxy-f2f4d8",
+      "feed_title": "SEISAMUSE",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://www.seis-jun.xyz/blog/2027-01-01-parking-fee.html",
+      "title": "免费停车两小时，我却连半小时都不敢停",
+      "link": "https://www.seis-jun.xyz/blog/2027-01-01-parking-fee.html",
+      "author": "",
+      "published": "2027-01-01T07:10:00+00:00",
+      "summary": "<p>今天开车送娃去上兴趣班，车子刚进商场的地上停车场，我就习惯性地看了一眼时间，在心里默默加了 30 分钟。每次送他过去都有个蛮有意思的现象，明明是他要赶着去上课，进了停车场以后，着急的那个人就变成了我。 这家商场停车，30 分钟以内免费，超过 30 分钟就要收费。按理说，送个小朋友上楼，半个小时怎么都够了。可这个时间从车...</p>",
+      "feed_slug": "wwwseisjunxy-f2f4d8",
+      "feed_title": "SEISAMUSE",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://vind.ink/Blogervoice/202612sports.html",
+      "title": "2026年12月运动月报",
+      "link": "https://vind.ink/Blogervoice/202612sports.html",
+      "author": "Vind🌙",
+      "published": "2027-01-01T05:55:32+00:00",
+      "summary": "昨夜发布的是更新了 2026 年华为运动健康大半年的年度总结。现在这个是 2026 年 12 月的月报。其中跳绳就是从 12 月开始的。 每月初，都会发布一次月报。信息来自华为手表和运动健康 App。 <a href=\"https://vind.ink/Blogervoice/202612sports.html\">阅读全文</a>",
+      "feed_slug": "vindink-a64730",
+      "feed_title": "风·墨",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://www.leitao.cn/?p=11730",
+      "title": "全国净资产超千万的家庭可能就200万户",
+      "link": "https://www.leitao.cn/11730.html",
+      "author": "作者",
+      "published": "2027-01-01T03:55:00+00:00",
+      "summary": "年轻时对于赚钱总是充满了幻想，认为赚钱就像鸡生蛋，蛋生鸡，会一年比一年多，最终总会实现富裕。以此为思考基础，2019年还写了一篇文章，认为手里有1000万现金还不够养老。当然那篇文章是从纸币贬值角度考...",
+      "feed_slug": "wwwleitaocn-956974",
+      "feed_title": "水拍石",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://whitebear.im/archives/38/",
+      "title": "BlogsClub发来的2026年度回忆",
+      "link": "https://whitebear.im/archives/38/",
+      "author": "白熊",
+      "published": "2027-01-01T03:39:00+00:00",
+      "summary": "众所周知，BlogsClub在每年0点都会推送年度回忆（年终总结）邮件",
+      "feed_slug": "whitebearim-69807a",
+      "feed_title": "I'M WHITEBEAR",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://dreams.plus/blog/2027/0001-xin-nian-kuai-le-bu-juan-le",
+      "title": "2027 新年快乐，不卷了",
+      "link": "https://dreams.plus/blog/2027/0001-xin-nian-kuai-le-bu-juan-le",
+      "author": "三秋桂子 (me@dreams.plus)",
+      "published": "2027-01-01T02:59:28+00:00",
+      "summary": "2027 年之后躺平很长一段时间。论文中不中顺其自然，慢慢投慢慢修。剩下的时间好好陪重要的人，认真赚钱，拜访名山秀川，睡到自然醒，走完最后一程",
+      "feed_slug": "dreamsplus-c05e66",
+      "feed_title": "Lex Blog",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://www.xiangshitan.com/post/3542.html",
+      "title": "2027，拈花一笑",
+      "link": "https://www.xiangshitan.com/post/3542.html",
+      "author": "",
+      "published": "2027-01-01T01:48:32+00:00",
+      "summary": "<p>2027，如约而至。去年到过北京、威海、大连、贵州、武汉、重庆，每一处大地，都有着独有的风貌，回想起来，短暂而留恋。这段时间，看《伟大的长征》，到第十集了。虽然是电视剧，但看起来如同是看纪录片，天天盼望着赶快到遵义会议啊。昨晚看到血战湘江，看到李德、博古，哎呀，那个恨得牙痒痒啊。纸上谈兵，展现的是活灵活现。然后，就在想，在我们的工作中呢，是不是也会出现这样的情况？每一个决策是否实事求是？是否倾听群众意见？</p><p></p><p>再看毛主席，不得不说伟人就是伟人，格局、视野、思维，真不是一般人能比的。都说时势造英雄，可英雄还真不常有。没有调查就没有发言权，深入群众，才能更好地为人民服务。很多历史书上的情节，在电视里面展现的淋漓尽致，难得的一部好片。2027年了，第一天，这一年，确乎想扎扎实实的学习毛泽东思想。几天前，在街头橱窗，看到一只猫。静静的举着手，笑眯眯的看着往来的人群。新的一年，面对苦难，拈花一笑，<span>祝所有人</span>笑口常开。</p>",
+      "feed_slug": "wwwxiangshit-b775d4",
+      "feed_title": "响石潭",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://www.zhyok.cn/archives/559/",
+      "title": "新年新气象，2027 年我来了",
+      "link": "https://www.zhyok.cn/archives/559/",
+      "author": "秋记Autumn",
+      "published": "2027-01-01T01:01:00+00:00",
+      "summary": "2027 年的第一天，太阳照常升起，日历翻开新的一页。\n过去一年的事，不必都翻出来复盘。那些纠结过的、反复想过的、半夜里翻来覆去的念头，就让它们留在 2026 年。\n新的一年，给自己定三条：\n一...",
+      "feed_slug": "wwwzhyokcn-cc71ae",
+      "feed_title": "秋記",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://www.seis-jun.xyz/blog/2027-01-01-quiet-fixer.html",
+      "title": "善战者",
+      "link": "https://www.seis-jun.xyz/blog/2027-01-01-quiet-fixer.html",
+      "author": "",
+      "published": "2026-12-31T23:40:43+00:00",
+      "summary": "<p>我是灾害控制局第三司第四处第五科的小职员。 我今天刚刚被辞退。 按照灾害局的规定，我需要履行保密协议。但是我被辞退了，这口恶气怎么出呢？ 该死的，我就只对你说，你可千万不要说出去。 灾害控制局，你知道吧，就是那个政府部门。你应该是听过的。这个部门简直手眼通天。 但他们做的事情你不知道，对吧。其实我也不知道。我只知道我们...</p>",
+      "feed_slug": "wwwseisjunxy-f2f4d8",
+      "feed_title": "SEISAMUSE",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://liuz.cn/2032",
+      "title": "用Docker部署Dujiao-Next数字商品售货系统",
+      "link": "https://liuz.cn/2032",
+      "author": "刘郎",
+      "published": "2026-12-31T23:17:00+00:00",
+      "summary": "Dujiao-Next  是原 独角数卡dujiaoka 项目的新版开源数字商品售货系统。原项目基于 PHP 开发，目前已停止更新与维护；Dujiao-Next 作为其迭代版本，采用 Go 后端...",
+      "feed_slug": "liuzcn-016b0b",
+      "feed_title": "刘郎阁",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://zhujay.com/talk/talk_detail.html?id=1317",
+      "title": "新年快乐！元旦好彩头已送达，互动榜三强也来报到",
+      "link": "https://zhujay.com/talk/talk_detail.html?id=1317",
+      "author": "虫虫",
+      "published": "2026-12-31T16:08:43+00:00",
+      "summary": "作者先向博友们送上2027年新年祝福，感谢过去一年的陪伴与支持；接着插播2026年度博客互动榜前三名（菲克、若梦博客、懒羊羊鉴赏官）并致谢；随后公布元旦抽奖结果，恭喜瓦匠、南香香、Hary三位获得精心小礼品，送上新年祝福，并鼓励未中奖博友，展望新一年继续相伴。",
+      "feed_slug": "zhujaycom-8d5d07",
+      "feed_title": "朱小呆",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://vind.ink/Photos/Fotografiska-27.html",
+      "title": "Fotografiska 上海 27 最后的徕卡",
+      "link": "https://vind.ink/Photos/Fotografiska-27.html",
+      "author": "Vind🌙",
+      "published": "2026-12-31T15:26:23+00:00",
+      "summary": "这是我 2026 年的最后一次去 Fotografiska，也是我的 Leica D-lux 8 相机最后一次拍照。其实那天拍的不多，主要氛围苏州河边的鸟，和室内的观展人两个场景。想了一下，还是不分开发了，都放一起吧。 <a href=\"https://vind.ink/Photos/Fotografiska-27.html\">阅读全文</a>",
+      "feed_slug": "vindink-a64730",
+      "feed_title": "风·墨",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    },
+    {
+      "guid": "https://vind.ink/Blogervoice/731.html",
+      "title": "【新】2026 运动总结",
+      "link": "https://vind.ink/Blogervoice/731.html",
+      "author": "Vind🌙",
+      "published": "2026-12-31T15:23:06+00:00",
+      "summary": "前面说过，我发现因为 12 月没结束， 2026 年运动总结其实还在记录每天的数据，正真到 1 月 1 日才算完结。 所以之后还会更新一版，或是新发一篇。 现在已经接近半夜，我今天也不会有更多运动了，无非多走几步路。所以现在更新一下最新版。同时，我也已把旧的删除。 2027，希望可以增大运动量，减少脂肪，提升睡眠。 <a href=\"https://vind.ink/Blogervoice/731.html\">阅读全文</a>",
+      "feed_slug": "vindink-a64730",
+      "feed_title": "风·墨",
+      "category": "独立博客",
+      "category_slug": "indie",
+      "read_time": 1
+    }
+  ]
+}
