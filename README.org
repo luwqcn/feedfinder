@@ -4,17 +4,17 @@
 
 * 目录与职责
 
-- *源清单（唯一编辑处）*：主站仓库的 =org/ff.org=（与 feedfinder 同级）
-  - *订阅源*：任意级别的标题，只要带 Org 链接 =[[博客主页][源名]]= 且属性抽屉有 =:URL:=，就是源（级别不参与判定）。属性抽屉写 =URL=（feed 地址）、=ENABLED=、=INTERVAL=（秒）；兼容 =- [[博客主页][源名]]= 列表项与旧 =:LINK:= 属性写法。标题行尾可带 Org 标签（如 =:80后:=），解析时自动剥掉。
-  - *分类（层级自适应）*：多个一级标题 → 只看一级标题；只有一个一级标题 → 一级标题是分类，某个二级标题下若有 ≥2 个三级订阅源，该二级标题也算分类（否则不算）。没有一级标题时降级：顶层节点下含 ≥2 个直接子源的算分类。
+- *源清单（唯一编辑处）* : =ff.org=
+  - *订阅源* ：任意级别的标题，只要带 Org 链接 =[[博客主页][源名]]= 且属性抽屉有 =:URL:=，就是源（级别不参与判定）。属性抽屉写 =URL=（feed 地址）、=ENABLED=、=INTERVAL=（秒）；兼容 =- [[博客主页][源名]]= 列表项与旧 =:LINK:= 属性写法。标题行尾可带 Org 标签（如 =:80后:=），解析时自动剥掉。
+  - *分类（层级自适应）* ：多个一级标题 → 只看一级标题；只有一个一级标题 → 一级标题是分类，某个二级标题下若有 ≥2 个三级订阅源，该二级标题也算分类（否则不算）。没有一级标题时降级：顶层节点下含 ≥2 个直接子源的算分类。
   - 分类/源标题下的正文段落 = 各自的简介，照抄原文展示，代码不写死文案。
   - 每个源归到最近的分类祖先；分类本身不作为源。
-- *本项目*：独立的 git 仓库（本项目根目录），推送到自己的 GitHub 远端。
+- *本项目* ：独立的 git 仓库（本项目根目录），推送到自己的 GitHub 远端。
   根目录的 =ff.org= 是源清单的*镜像副本*，由同步脚本生成，CI 读它（CI 里只有这份镜像）。
 
 #+BEGIN_SRC text
 feedfinder/
-  ff.org                源清单镜像（自动生成，勿手改）
+  ff.org                源清单
   scripts/
     ff_parse.py         纯 Python：ff.org -> data/feeds.json（CI 无 Emacs 依赖）
     ff-parse.el          旧版 Emacs 解析器，保留作对照，不再被调用
@@ -30,21 +30,6 @@ feedfinder/
   ci/ff.yml.template     workflow 副本，改了记得同步过去
 #+END_SRC
 
-* 本地改了 ff.org 之后
-
-*方式一（自动）*：在主站仓库照常 =git commit=（含 =org/ff.org=），post-commit hook 会自动调用 =ff-sync.sh=：复制源清单 → 提交 → 推 GitHub → 触发 Actions（抓取并部署 gh-pages）。日志在 =data/sync.log=。
-
-*方式二（手动）*：不想在主站仓库提交时，直接跑：
-
-#+BEGIN_SRC sh
-cd /path/to/feedfinder
-./scripts/ff-sync.sh -m "加了两个新博客"
-#+END_SRC
-
-脚本用 SHA256 内容指纹判断，源清单没变就跳过；要强制推送加 =--force=；只看不推加 =--dry-run=。
-
-推送需要 GitHub PAT（Contents: Read and write），通过 =GH_TOKEN= 环境变量传入；没设就用 git 已配置的凭证。（这只是 =ff-sync.sh= 把 main 推上 GitHub 用的，跟部署无关。）
-
 * 本地预览
 
 #+BEGIN_SRC sh
@@ -58,9 +43,9 @@ cd /path/to/feedfinder
 
 workflow 已激活在 =.github/workflows/ff.yml=（=ci/ff.yml.template= 是同样内容的副本）。触发方式：
 
-- *源清单改动*：=ff-sync.sh= 推送后立刻跑一次（改完即生效）
-- *定时兜底*：每 4 小时（北京 08/12/16/20/00/04）抓新文章
-- *手动*：workflow_dispatch；勾选 =force_deploy= 可跳过内容指纹强制部署（首次迁移/补部署用）
+- *源清单改动* ：推送后立刻跑一次（改完即生效）
+- *定时兜底* ：每 4 小时（北京 08/12/16/20/00/04）抓新文章
+- *手动* ：workflow_dispatch；勾选 =force_deploy= 可跳过内容指纹强制部署（首次迁移/补部署用）
 
 关键设计：
 
@@ -82,7 +67,6 @@ workflow 已激活在 =.github/workflows/ff.yml=（=ci/ff.yml.template= 是同�
 3. 仓库 Settings → Pages → Build and deployment → Source 选 *Deploy from a branch*，Branch 选 =gh-pages=、目录 =/ (root)=，保存。
 4. Cloudflare DNS：把 =ff= 记录改为 CNAME → =luwqcn.github.io=，*代理状态必须选「仅 DNS」（灰云）*，橙云会挡住 Let's Encrypt 证书签发。
 5. 在 GitHub Pages 设置里填 Custom domain =ff.luwq.cn=，等 DNS 检查通过、证书签发后勾选 Enforce HTTPS。
-6. 验证 =https://ff.luwq.cn=；旧 Cloudflare Pages 项目和旧 CNAME 值先留作回滚，确认无误后再删。
 
 * 规则备忘
 

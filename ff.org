@@ -131,7 +131,7 @@
 :INTERVAL: 14400
 :END:
 军爸，从事单片机编程教育行业。
-** [[https://vind.ink][风·墨]]
+** [[https://vind.ink][风·影]]
 :PROPERTIES:
 :URL: https://Vind.ink/feed/
 :ENABLED: yes
@@ -334,6 +334,13 @@ z世代青年。
 :INTERVAL: 14400
 :END:
 老张，写了十几年的独立博客。
+** [[https://elizen.me][Elizen]]
+:PROPERTIES:
+:URL: https://elizen.me/rss.xml
+:ENABLED: yes
+:INTERVAL: 14400
+:END:
+文字留下来，生活才有回声。
 
 * 博客聚集 :noexport:
 阅读各博客聚集的精选文章。
